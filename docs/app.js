@@ -3,6 +3,8 @@ const $ = s => document.querySelector(s);
 const $$ = s => document.querySelectorAll(s);
 const key = 'mankiw-study-v1';
 const labels = {quiz: '간단한 퀴즈', application: '응용 문제', ox: '개념 OX'};
+const ranges = {};
+let activeRange, rangeRequest = 0;
 let data, chapter = 'all', kind = 'all', filter = 'all', selected = null, order = null, records = {}, reviewId = null;
 try {
   const stored = JSON.parse(localStorage.getItem(key) || '{}');
@@ -11,6 +13,7 @@ try {
 const safe = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;'}[c]));
 const paragraphs = s => String(s || '').split('\n').map(p => `<p>${safe(p)}</p>`).join('');
 const record = q => records[q.id] || {};
+const sourceLinks = q => q.references?.map(({title, url}) => `<p><a href="${safe(url)}" target="_blank" rel="noopener noreferrer">${safe(title)}</a></p>`).join('') || '';
 const autoGraded = q => q.kind === 'quiz' || q.kind === 'ox';
 const choices = q => q.kind === 'ox' ? ['o', 'x'] : q.answerChoices || ['a', 'b', 'c', 'd'];
 function save() {
@@ -52,7 +55,7 @@ function stats() {
   $('#total').textContent = all.length;
   $('#percent').textContent = `${p}%`;
   $('#ring').style.background = `conic-gradient(var(--green) ${p}%,#d3dbc8 ${p}%)`;
-  $('#score').textContent = checked.length ? `퀴즈·OX ${checked.length}문제 채점 · ${correct}문제 정답` : '차근차근 시작해 보세요';
+  $('#score').textContent = checked.length ? `${activeRange === 'final' ? '퀴즈' : '퀴즈·OX'} ${checked.length}문제 채점 · ${correct}문제 정답` : '차근차근 시작해 보세요';
 }
 function navigation() {
   const counts = ch => data.questions.filter(q => ch === 'all' || q.chapter === ch).length;
@@ -85,7 +88,7 @@ function render() {
 }
 function explanation(q, checked) {
   if (!q.explanation || autoGraded(q) && !checked) return '';
-  return `<details class="explanation" ${autoGraded(q) ? 'open' : ''}><summary>${q.kind === 'application' ? '해설 보기 · 풀이 과정과 판단 근거' : '해설 · 왜 이 답일까요?'}</summary><div class="explanation-body">${paragraphs(q.explanation)}<span class="note">${safe(q.explanationSource)}</span></div></details>`;
+  return `<details class="explanation" ${autoGraded(q) ? 'open' : ''}><summary>${q.kind === 'application' ? '해설 보기 · 풀이 과정과 판단 근거' : '해설 · 왜 이 답일까요?'}</summary><div class="explanation-body">${paragraphs(q.explanation)}${sourceLinks(q)}<span class="note">${safe(q.explanationSource)}</span></div></details>`;
 }
 function card(qs) {
   const q = qs.find(q => q.id === selected);
@@ -151,7 +154,12 @@ $('#import').onchange = async e => {
     const x = JSON.parse(await e.target.files[0].text());
     if (x.version !== 1 || !x.records || typeof x.records !== 'object' || Array.isArray(x.records)) throw Error();
     const valid = {};
-    for (const q of data.questions) {
+    const current = data.questions;
+    const activeIds = new Set(current.map(q => q.id));
+    const other = Object.keys(x.records).some(id => !activeIds.has(id))
+      ? await loadRange(activeRange === 'final' ? 'midterm' : 'final')
+      : null;
+    for (const q of [...current, ...(other?.questions || [])]) {
       const r = x.records[q.id];
       if (r && typeof r === 'object' && !Array.isArray(r)) {
         const choice = autoGraded(q) && choices(q).includes(r.choice) ? r.choice : null;
@@ -164,10 +172,64 @@ $('#import').onchange = async e => {
   } catch { toast('올바른 학습 기록 JSON 파일을 선택해 주세요.'); }
   e.target.value = '';
 };
-fetch('data.json?v=20261022-clean9').then(r => { if (!r.ok) throw Error(); return r.json(); }).then(d => {
-  data = d; $('#scope').textContent = d.scope;
-  const counts = k => d.questions.filter(q => q.kind === k).length;
-  $('#inventory').textContent = `교재 ${counts('quiz') + counts('application')}문항 해설 · 개념 OX ${counts('ox')}문항`;
-  render();
-  window.Exam.init(d);
-}).catch(() => { $('#card').innerHTML = '<div class="empty">문제 데이터를 불러오지 못했습니다. 페이지를 새로고침해 주세요.</div>'; });
+
+function loadRange(range) {
+  const file = range === 'final' ? 'final-data.json' : 'data.json';
+  ranges[range] ??= fetch(`${file}?v=20261113`).then(response => {
+    if (!response.ok) throw Error('문제 데이터를 불러오지 못했습니다.');
+    return response.json();
+  }).catch(error => {
+    delete ranges[range];
+    throw error;
+  });
+  return ranges[range];
+}
+
+async function selectRange(range) {
+  const request = ++rangeRequest;
+  if (range === activeRange) return;
+  try {
+    const next = await loadRange(range);
+    if (request !== rangeRequest) return;
+    data = next;
+    activeRange = range;
+    const final = range === 'final';
+    chapter = 'all'; kind = 'all'; filter = 'all';
+    selected = null; order = null; reviewId = null;
+    $('#filter').value = 'all';
+    $('#filter option[value="wrong"]').textContent = final ? '오답 (퀴즈)' : '오답 (퀴즈·OX)';
+    $$('#types button').forEach(button => {
+      const all = button.dataset.kind === 'all';
+      button.hidden = final && button.dataset.kind === 'ox';
+      button.classList.toggle('active', all);
+      button.setAttribute('aria-pressed', String(all));
+    });
+    $$('[data-range]').forEach(button => button.setAttribute('aria-pressed', String(button.dataset.range === range)));
+    $('#scope').textContent = data.scope;
+    $('#final-notes').hidden = !final;
+    $('#final-sources').hidden = !final;
+    $('#midterm-sources').hidden = final;
+    const count = kind => data.questions.filter(q => q.kind === kind).length;
+    $('#inventory').textContent = final
+      ? `교재 퀴즈 ${count('quiz')}문항 · 응용 문제 ${count('application')}문항`
+      : `교재 ${count('quiz') + count('application')}문항 해설 · 개념 OX ${count('ox')}문항`;
+    render();
+    window.Exam.setScope(data, range);
+  } catch {
+    if (request !== rangeRequest) return;
+    if (data) toast('문제 데이터를 불러오지 못했습니다. 다시 시도해 주세요.');
+    else $('#card').innerHTML = '<div class="empty">문제 데이터를 불러오지 못했습니다. 페이지를 새로고침해 주세요.</div>';
+  }
+}
+
+const rangeFromUrl = () => location.hash === '#final' ? 'final' : 'midterm';
+$$('[data-range]').forEach(button => {
+  button.onclick = () => {
+    const range = button.dataset.range;
+    history.replaceState(null, '', range === 'final' ? '#final' : location.pathname + location.search);
+    selectRange(range);
+  };
+});
+window.addEventListener('hashchange', () => selectRange(rangeFromUrl()));
+window.Exam.init();
+selectRange(rangeFromUrl());

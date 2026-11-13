@@ -1,0 +1,2034 @@
+{
+  "scope": "MQ3·MQ4 · 10·11·21·23·24장",
+  "chapters": {
+    "10": "외부효과",
+    "11": "공공재와 공유자원",
+    "21": "소비자 선택 이론",
+    "23": "국민소득의 측정",
+    "24": "생계비의 측정"
+  },
+  "questions": [
+    {
+      "id": "10-quiz-1",
+      "chapter": 10,
+      "kind": "quiz",
+      "number": 1,
+      "images": [
+        "questions/final/10-quiz-1-1.webp"
+      ],
+      "pages": [
+        260
+      ],
+      "printedPages": [
+        228
+      ],
+      "sourcePdf": "맨큐의 경제학 제 9판.pdf",
+      "answer": "c",
+      "explanation": "정답 C. 잘 관리된 잔디는 이웃에게 미관상의 편익을 주며, C에서는 그 대가가 지급되지 않는다. B는 이웃에게 매연 피해를 주는 부정적 외부효과다.",
+      "explanationSource": "학습용 자체 작성 해설 · 교재 공식 해설 아님",
+      "source": "『맨큐의 경제학 제9판』 · 교재 228쪽 (PDF 260쪽) · 필기 없는 원문"
+    },
+    {
+      "id": "10-quiz-2",
+      "chapter": 10,
+      "kind": "quiz",
+      "number": 2,
+      "images": [
+        "questions/final/10-quiz-2-1.webp"
+      ],
+      "pages": [
+        260
+      ],
+      "printedPages": [
+        228
+      ],
+      "sourcePdf": "맨큐의 경제학 제 9판.pdf",
+      "answer": "b",
+      "explanation": "정답 B. 사회적 한계비용은 사적 한계비용에 외부비용을 더한 값이므로 공급곡선 위에 있다. 수요곡선과 교차하는 수량은 시장 균형보다 작다.",
+      "explanationSource": "학습용 자체 작성 해설 · 교재 공식 해설 아님",
+      "source": "『맨큐의 경제학 제9판』 · 교재 228쪽 (PDF 260쪽) · 필기 없는 원문"
+    },
+    {
+      "id": "10-quiz-3",
+      "chapter": 10,
+      "kind": "quiz",
+      "number": 3,
+      "images": [
+        "questions/final/10-quiz-3-1.webp"
+      ],
+      "pages": [
+        269
+      ],
+      "printedPages": [
+        237
+      ],
+      "sourcePdf": "맨큐의 경제학 제 9판.pdf",
+      "answer": "a",
+      "explanation": "정답 A. 단위당 세금이 외부비용을 반영하면 소비자 가격이 오르고 거래량은 감소한다. 외부비용이 편익보다 큰 거래가 줄어 효율성이 높아진다.",
+      "explanationSource": "학습용 자체 작성 해설 · 교재 공식 해설 아님",
+      "source": "『맨큐의 경제학 제9판』 · 교재 237쪽 (PDF 269쪽) · 필기 없는 원문"
+    },
+    {
+      "id": "10-quiz-4",
+      "chapter": 10,
+      "kind": "quiz",
+      "number": 4,
+      "images": [
+        "questions/final/10-quiz-4-1.webp"
+      ],
+      "pages": [
+        269
+      ],
+      "printedPages": [
+        237
+      ],
+      "sourcePdf": "맨큐의 경제학 제 9판.pdf",
+      "answer": "d",
+      "explanation": "정답 D. 적절한 교정적 조세는 외부비용이 반영되지 않아 이미 발생한 순손실을 줄인다. 이 모형에서는 소비자 가격이 오르고 거래량은 줄며 정부는 세수를 얻는다.",
+      "explanationSource": "학습용 자체 작성 해설 · 교재 공식 해설 아님",
+      "source": "『맨큐의 경제학 제9판』 · 교재 237쪽 (PDF 269쪽) · 필기 없는 원문"
+    },
+    {
+      "id": "10-quiz-5",
+      "chapter": 10,
+      "kind": "quiz",
+      "number": 5,
+      "images": [
+        "questions/final/10-quiz-5-1.webp",
+        "questions/final/10-quiz-5-2.webp"
+      ],
+      "pages": [
+        269
+      ],
+      "printedPages": [
+        237
+      ],
+      "sourcePdf": "맨큐의 경제학 제 9판.pdf",
+      "answer": "b",
+      "explanation": "정답 B. 배출 1단위를 위해 필요한 배출권 1개의 시장가격은 50달러다. 배출 1단위에 50달러를 매기는 세금도 같은 한계 유인을 준다.",
+      "explanationSource": "학습용 자체 작성 해설 · 교재 공식 해설 아님",
+      "source": "『맨큐의 경제학 제9판』 · 교재 237쪽 (PDF 269쪽) · 필기 없는 원문"
+    },
+    {
+      "id": "10-quiz-6",
+      "chapter": 10,
+      "kind": "quiz",
+      "number": 6,
+      "images": [
+        "questions/final/10-quiz-6-1.webp"
+      ],
+      "pages": [
+        269
+      ],
+      "printedPages": [
+        237
+      ],
+      "sourcePdf": "맨큐의 경제학 제 9판.pdf",
+      "answer": "c",
+      "explanation": "정답 C. 오염의 피해가 커서 배출량 0이 최적이면 금지라는 직접 규제가 목표를 달성할 수 있다. 기업별 감축비용 차이가 크거나 정부가 이를 알기 어려울 때에는 시장 기반 정책이 그 차이를 활용한다.",
+      "explanationSource": "학습용 자체 작성 해설 · 교재 공식 해설 아님",
+      "source": "『맨큐의 경제학 제9판』 · 교재 237쪽 (PDF 269쪽) · 필기 없는 원문"
+    },
+    {
+      "id": "10-quiz-7",
+      "chapter": 10,
+      "kind": "quiz",
+      "number": 7,
+      "images": [
+        "questions/final/10-quiz-7-1.webp",
+        "questions/final/10-quiz-7-2.webp"
+      ],
+      "pages": [
+        274
+      ],
+      "printedPages": [
+        242
+      ],
+      "sourcePdf": "맨큐의 경제학 제 9판.pdf",
+      "answer": "a",
+      "explanation": "정답 A. 재산권이 명확하고 거래비용이 없으면 당사자가 직접 협상해 공동 잉여를 높일 수 있다. 권리의 초기 배분에 따라 보상 방향은 달라진다.",
+      "explanationSource": "학습용 자체 작성 해설 · 교재 공식 해설 아님",
+      "source": "『맨큐의 경제학 제9판』 · 교재 242쪽 (PDF 274쪽) · 필기 없는 원문"
+    },
+    {
+      "id": "10-quiz-8",
+      "chapter": 10,
+      "kind": "quiz",
+      "number": 8,
+      "images": [
+        "questions/final/10-quiz-8-1.webp"
+      ],
+      "pages": [
+        274
+      ],
+      "printedPages": [
+        242
+      ],
+      "sourcePdf": "맨큐의 경제학 제 9판.pdf",
+      "answer": "c",
+      "explanation": "정답 C. 협상·계약·집행에 드는 비용이 크면 합의를 통해 얻는 이득이 있어도 협상이 성립하기 어렵다.",
+      "explanationSource": "학습용 자체 작성 해설 · 교재 공식 해설 아님",
+      "source": "『맨큐의 경제학 제9판』 · 교재 242쪽 (PDF 274쪽) · 필기 없는 원문"
+    },
+    {
+      "id": "10-application-1",
+      "chapter": 10,
+      "kind": "application",
+      "number": 1,
+      "images": [
+        "questions/final/10-application-1-1.webp"
+      ],
+      "pages": [
+        276
+      ],
+      "printedPages": [
+        244
+      ],
+      "sourcePdf": "맨큐의 경제학 제 9판.pdf",
+      "answer": "",
+      "explanation": "잠금장치가 눈에 보이면 절도범이 상대적으로 훔치기 쉬운 다른 차량으로 옮겨갈 수 있다. 다른 차주가 그 위험을 부담하므로 부정적 외부효과다.\n추적장치 설치 여부를 절도범이 알아보기 어렵다면 검거 위험이 전반적으로 올라 다른 차주에게도 편익이 돌아간다. 추적장치의 외부편익을 감안해 보조금을 검토할 수 있다. 잠금장치의 경우 자기 차량 보호와 다른 차량으로의 절도 이동을 함께 따져야 한다.",
+      "explanationSource": "학습용 자체 작성 해설 · 교재 공식 해설 아님",
+      "source": "『맨큐의 경제학 제9판』 · 교재 244쪽 (PDF 276쪽) · 필기 없는 원문"
+    },
+    {
+      "id": "10-application-2",
+      "chapter": 10,
+      "kind": "application",
+      "number": 2,
+      "images": [
+        "questions/final/10-application-2-1.webp"
+      ],
+      "pages": [
+        276
+      ],
+      "printedPages": [
+        244
+      ],
+      "sourcePdf": "맨큐의 경제학 제 9판.pdf",
+      "answer": "",
+      "explanation": "(a) 초기 화재를 진압하면 이웃 건물로 불이 번질 가능성도 작아진다.\n(b–c) 가로축을 소화기 수량, 세로축을 단위당 비용·편익으로 둔다. 우하향하는 수요(MPB) 위에 MSB를 그리고, 우상향하는 공급(MPC)은 MSC와 겹쳐 그린다. 시장 수량은 MPB와 공급의 교점, 효율 수량은 그 오른쪽의 MSB와 공급의 교점이다.\n(d) 소화기 1대당 10달러의 보조금으로 구매자의 유효 가격을 낮추면 외부편익을 내부화할 수 있다.",
+      "explanationSource": "학습용 자체 작성 해설 · 교재 공식 해설 아님",
+      "source": "『맨큐의 경제학 제9판』 · 교재 244쪽 (PDF 276쪽) · 필기 없는 원문"
+    },
+    {
+      "id": "10-application-3",
+      "chapter": 10,
+      "kind": "application",
+      "number": 3,
+      "images": [
+        "questions/final/10-application-3-1.webp",
+        "questions/final/10-application-3-2.webp"
+      ],
+      "pages": [
+        276
+      ],
+      "printedPages": [
+        244
+      ],
+      "sourcePdf": "맨큐의 경제학 제 9판.pdf",
+      "answer": "",
+      "explanation": "(a) 주류 소비의 외부 피해를 편익 측에 표시한다. 수요곡선(MPB) 아래에 사회적 가치곡선(MSB)을 그리고 공급과 사회적 비용은 겹쳐 그린다. 시장 수량은 수요와 공급의 교점, 최적 수량은 MSB와 공급의 교점이므로 왼쪽에 있다. 같은 피해를 공급 위의 사회적 비용 쐐기로 옮겨 그려도 최적 수량은 같다.\n(b) 최적 수량부터 시장 수량까지 사회적 비용이 사회적 가치를 초과한다. 그 구간에서 두 사회적 한계곡선 사이의 면적이 순손실이다.",
+      "explanationSource": "학습용 자체 작성 해설 · 교재 공식 해설 아님",
+      "source": "『맨큐의 경제학 제9판』 · 교재 244쪽 (PDF 276쪽) · 필기 없는 원문"
+    },
+    {
+      "id": "10-application-4",
+      "chapter": 10,
+      "kind": "application",
+      "number": 4,
+      "images": [
+        "questions/final/10-application-4-1.webp",
+        "questions/final/10-application-4-2.webp"
+      ],
+      "pages": [
+        276,
+        277
+      ],
+      "printedPages": [
+        244,
+        245
+      ],
+      "sourcePdf": "맨큐의 경제학 제 9판.pdf",
+      "answer": "",
+      "explanation": "(a) 같은 양을 감축하려면 한계감축비용이 낮은 기업에 감축을 더 배분한다. 비용이 높은 곳에서 1단위 감축을 옮기면 총비용이 줄어든다.\n(b) 획일적 규제 아래에서는 기준을 지킨 기업이 추가로 감축해도 절세나 판매수입을 얻지 못한다.\n(c) 세금은 감축 1단위마다 세금을 아껴 주고, 배출권은 감축 1단위마다 판매 가능한 권리를 남긴다. 한계감축비용이 그 가격보다 낮은 기업은 더 많이 줄인다.",
+      "explanationSource": "학습용 자체 작성 해설 · 교재 공식 해설 아님",
+      "source": "『맨큐의 경제학 제9판』 · 교재 244, 245쪽 (PDF 276, 277쪽) · 필기 없는 원문"
+    },
+    {
+      "id": "10-application-5",
+      "chapter": 10,
+      "kind": "application",
+      "number": 5,
+      "images": [
+        "questions/final/10-application-5-1.webp"
+      ],
+      "pages": [
+        277
+      ],
+      "printedPages": [
+        245
+      ],
+      "sourcePdf": "맨큐의 경제학 제 9판.pdf",
+      "answer": "",
+      "explanation": "(a) 가격 1.50달러에서 4병을 산다. 소비자잉여는 5 + 4 + 3 + 2 − 4×1.50 = 8달러다. 수평 공급이므로 생산자잉여는 0이다.\n(b) 주민 1인당 평균 외부비용 4달러를 빼면 1인당 총잉여는 4달러다.\n(c) 네 번째 병을 포기하면 개인 소비자잉여가 0.50달러 줄어든다. 주민이 N명이고 오염 피해가 균등 분산된다면 본인 피해는 1/N달러 줄어 개인 순변화는 −0.50 + 1/N달러다. 마을 전체는 비용 1달러를 아껴 순잉여가 0.50달러 늘어난다.\n(d) 세후 가격은 2.50달러이고 3병을 산다. 1인당 소비자잉여 4.50달러, 외부비용 3달러, 세수 3달러이므로 총잉여는 4.50달러다.\n(e) 1인당 총잉여가 4달러에서 4.50달러로 증가하므로 효율 기준으로 찬성한다. 세수 사용에 따라 주민별 체감 효과는 달라질 수 있다.",
+      "explanationSource": "학습용 자체 작성 해설 · 교재 공식 해설 아님",
+      "source": "『맨큐의 경제학 제9판』 · 교재 245쪽 (PDF 277쪽) · 필기 없는 원문"
+    },
+    {
+      "id": "10-application-6",
+      "chapter": 10,
+      "kind": "application",
+      "number": 6,
+      "images": [
+        "questions/final/10-application-6-1.webp",
+        "questions/final/10-application-6-2.webp"
+      ],
+      "pages": [
+        277
+      ],
+      "printedPages": [
+        245
+      ],
+      "sourcePdf": "맨큐의 경제학 제 9판.pdf",
+      "answer": "",
+      "explanation": "(a) 브루노가 즐기는 큰 음악이 벽을 넘어 플라시도에게 소음 피해를 준다.\n(b) 조용한 시간대나 최대 음량을 정할 수 있다. 브루노의 편익이 이웃의 피해보다 큰 상황까지 일률적으로 금지하면 잉여를 잃는다.\n(c) 브루노의 편익보다 피해가 크다면 플라시도가 음량을 줄이는 대가를 제안할 수 있다. 피해가 더 작다면 음악을 유지하는 쪽이 효율적이다. 상대의 가치를 알기 어렵거나 협상·집행 비용이 크면 합의가 실패할 수 있다.",
+      "explanationSource": "학습용 자체 작성 해설 · 교재 공식 해설 아님",
+      "source": "『맨큐의 경제학 제9판』 · 교재 245쪽 (PDF 277쪽) · 필기 없는 원문"
+    },
+    {
+      "id": "10-application-7",
+      "chapter": 10,
+      "kind": "application",
+      "number": 7,
+      "images": [
+        "questions/final/10-application-7-1.webp",
+        "questions/final/10-application-7-figure.webp"
+      ],
+      "pages": [
+        277,
+        267
+      ],
+      "printedPages": [
+        245,
+        235
+      ],
+      "sourcePdf": "맨큐의 경제학 제 9판.pdf",
+      "answer": "",
+      "explanation": "(a) 같은 배출 가격에서 기업이 더 싼 기술로 감축할 수 있어 배출권 수요곡선이 왼쪽으로 이동한다.\n(b) 가로축에 배출량, 세로축에 배출 단가를 둔다. 단위세가 고정이면 수평인 가격선과 새 수요곡선의 교점이 왼쪽으로 이동한다. 배출권 총량을 고정하면 수직선과 새 수요곡선의 교점 가격이 낮아진다. 수요가 크게 줄어 총량 제약이 더 이상 구속적이지 않으면 일부 배출권은 사용되지 않는다.",
+      "explanationSource": "학습용 자체 작성 해설 · 교재 공식 해설 아님",
+      "source": "『맨큐의 경제학 제9판』 · 교재 245, 235쪽 (PDF 277, 267쪽) · 필기 없는 원문"
+    },
+    {
+      "id": "10-application-8",
+      "chapter": 10,
+      "kind": "application",
+      "number": 8,
+      "images": [
+        "questions/final/10-application-8-1.webp"
+      ],
+      "pages": [
+        277
+      ],
+      "printedPages": [
+        245
+      ],
+      "sourcePdf": "맨큐의 경제학 제 9판.pdf",
+      "answer": "",
+      "explanation": "(a) 경쟁적으로 거래하고 거래비용이 없으면, 무상 배분과 경매 모두 낮은 감축비용을 가진 기업에 감축이 배분된다. 경매는 배출권 가치의 일부를 정부 수입으로 돌린다.\n(b) 무상 배분 자체는 그런 모형에서 효율을 떨어뜨리지 않는다. 실제로는 시장지배력, 거래비용이나 미래 배분을 얻기 위한 배출 확대가 결과를 바꿀 수 있다.",
+      "explanationSource": "학습용 자체 작성 해설 · 교재 공식 해설 아님",
+      "source": "『맨큐의 경제학 제9판』 · 교재 245쪽 (PDF 277쪽) · 필기 없는 원문"
+    },
+    {
+      "id": "10-application-9",
+      "chapter": 10,
+      "kind": "application",
+      "number": 9,
+      "images": [
+        "questions/final/10-application-9-1.webp"
+      ],
+      "pages": [
+        277
+      ],
+      "printedPages": [
+        245
+      ],
+      "sourcePdf": "맨큐의 경제학 제 9판.pdf",
+      "answer": "",
+      "explanation": "(a) 초기 90단위에서 30단위를 감축한다. C가 20단위(단위당 10달러), A가 10단위(단위당 20달러)를 줄이는 것이 최저비용이다. C는 배출권 20개를 B에 팔고 A는 자신의 20개를 사용한다. 감축비용은 20×10 + 10×20 = 400달러다.\n(b) 거래할 수 없으면 A가 10단위, B가 20단위를 줄인다. 총비용은 10×20 + 20×30 = 800달러로 400달러 늘어난다.",
+      "explanationSource": "학습용 자체 작성 해설 · 교재 공식 해설 아님",
+      "source": "『맨큐의 경제학 제9판』 · 교재 245쪽 (PDF 277쪽) · 필기 없는 원문"
+    },
+    {
+      "id": "11-quiz-1",
+      "chapter": 11,
+      "kind": "quiz",
+      "number": 1,
+      "images": [
+        "questions/final/11-quiz-1-1.webp"
+      ],
+      "pages": [
+        282
+      ],
+      "printedPages": [
+        250
+      ],
+      "sourcePdf": "맨큐의 경제학 제 9판.pdf",
+      "answer": "a",
+      "explanation": "정답 A. 사적 재화와 클럽재는 대가를 내지 않은 이용자를 배제할 수 있다.",
+      "explanationSource": "학습용 자체 작성 해설 · 교재 공식 해설 아님",
+      "source": "『맨큐의 경제학 제9판』 · 교재 250쪽 (PDF 282쪽) · 필기 없는 원문"
+    },
+    {
+      "id": "11-quiz-2",
+      "chapter": 11,
+      "kind": "quiz",
+      "number": 2,
+      "images": [
+        "questions/final/11-quiz-2-1.webp"
+      ],
+      "pages": [
+        282
+      ],
+      "printedPages": [
+        250
+      ],
+      "sourcePdf": "맨큐의 경제학 제 9판.pdf",
+      "answer": "b",
+      "explanation": "정답 B. 사적 재화와 공유자원은 한 사람이 사용하면 다른 사람에게 남는 양이나 품질이 줄어든다.",
+      "explanationSource": "학습용 자체 작성 해설 · 교재 공식 해설 아님",
+      "source": "『맨큐의 경제학 제9판』 · 교재 250쪽 (PDF 282쪽) · 필기 없는 원문"
+    },
+    {
+      "id": "11-quiz-3",
+      "chapter": 11,
+      "kind": "quiz",
+      "number": 3,
+      "images": [
+        "questions/final/11-quiz-3-1.webp"
+      ],
+      "pages": [
+        288
+      ],
+      "printedPages": [
+        256
+      ],
+      "sourcePdf": "맨큐의 경제학 제 9판.pdf",
+      "answer": "b",
+      "explanation": "정답 B. 국방의 보호 혜택을 주민별로 차단하기 어렵고, 한 사람이 보호받아도 다른 사람의 보호가 줄지 않는다.",
+      "explanationSource": "학습용 자체 작성 해설 · 교재 공식 해설 아님",
+      "source": "『맨큐의 경제학 제9판』 · 교재 256쪽 (PDF 288쪽) · 필기 없는 원문"
+    },
+    {
+      "id": "11-quiz-4",
+      "chapter": 11,
+      "kind": "quiz",
+      "number": 4,
+      "images": [
+        "questions/final/11-quiz-4-1.webp"
+      ],
+      "pages": [
+        288
+      ],
+      "printedPages": [
+        256
+      ],
+      "sourcePdf": "맨큐의 경제학 제 9판.pdf",
+      "answer": "b",
+      "explanation": "정답 B. 무임승차가 가능하면 개인이 자발적으로 부담하는 금액이 사회적 편익보다 작아 시장 공급량이 사회적으로 적정한 양보다 작아진다.",
+      "explanationSource": "학습용 자체 작성 해설 · 교재 공식 해설 아님",
+      "source": "『맨큐의 경제학 제9판』 · 교재 256쪽 (PDF 288쪽) · 필기 없는 원문"
+    },
+    {
+      "id": "11-quiz-5",
+      "chapter": 11,
+      "kind": "quiz",
+      "number": 5,
+      "images": [
+        "questions/final/11-quiz-5-1.webp",
+        "questions/final/11-quiz-5-2.webp"
+      ],
+      "pages": [
+        288
+      ],
+      "printedPages": [
+        256
+      ],
+      "sourcePdf": "맨큐의 경제학 제 9판.pdf",
+      "answer": "d",
+      "explanation": "정답 D. 편익 합계는 80 + 50 − 30 = 100달러로 비용 120달러보다 작다. 균등 부담 시 찬성자가 과반일 수 있어도 순편익은 −20달러다.",
+      "explanationSource": "학습용 자체 작성 해설 · 교재 공식 해설 아님",
+      "source": "『맨큐의 경제학 제9판』 · 교재 256쪽 (PDF 288쪽) · 필기 없는 원문"
+    },
+    {
+      "id": "11-quiz-6",
+      "chapter": 11,
+      "kind": "quiz",
+      "number": 6,
+      "images": [
+        "questions/final/11-quiz-6-1.webp"
+      ],
+      "pages": [
+        293
+      ],
+      "printedPages": [
+        261
+      ],
+      "sourcePdf": "맨큐의 경제학 제 9판.pdf",
+      "answer": "d",
+      "explanation": "정답 D. 개방된 바다에서 어부를 배제하기는 어렵지만 한 사람이 잡은 물고기는 다른 사람이 잡을 수 없다.",
+      "explanationSource": "학습용 자체 작성 해설 · 교재 공식 해설 아님",
+      "source": "『맨큐의 경제학 제9판』 · 교재 261쪽 (PDF 293쪽) · 필기 없는 원문"
+    },
+    {
+      "id": "11-quiz-7",
+      "chapter": 11,
+      "kind": "quiz",
+      "number": 7,
+      "images": [
+        "questions/final/11-quiz-7-1.webp"
+      ],
+      "pages": [
+        293
+      ],
+      "printedPages": [
+        261
+      ],
+      "sourcePdf": "맨큐의 경제학 제 9판.pdf",
+      "answer": "c",
+      "explanation": "정답 C. 사용자가 다른 이용자에게 전가하는 비용을 고려하지 않으면 공유자원이 과잉 이용된다.",
+      "explanationSource": "학습용 자체 작성 해설 · 교재 공식 해설 아님",
+      "source": "『맨큐의 경제학 제9판』 · 교재 261쪽 (PDF 293쪽) · 필기 없는 원문"
+    },
+    {
+      "id": "11-quiz-8",
+      "chapter": 11,
+      "kind": "quiz",
+      "number": 8,
+      "images": [
+        "questions/final/11-quiz-8-1.webp"
+      ],
+      "pages": [
+        293
+      ],
+      "printedPages": [
+        261
+      ],
+      "sourcePdf": "맨큐의 경제학 제 9판.pdf",
+      "answer": "d",
+      "explanation": "정답 D. 비혼잡 시간대에 추가 차량이 다른 차량을 지체시키지 않는다는 가정 아래 추가 사용의 한계혼잡비용은 0이다.",
+      "explanationSource": "학습용 자체 작성 해설 · 교재 공식 해설 아님",
+      "source": "『맨큐의 경제학 제9판』 · 교재 261쪽 (PDF 293쪽) · 필기 없는 원문"
+    },
+    {
+      "id": "11-application-1",
+      "chapter": 11,
+      "kind": "application",
+      "number": 1,
+      "images": [
+        "questions/final/11-application-1-1.webp",
+        "questions/final/11-application-1-figure.webp"
+      ],
+      "pages": [
+        295,
+        281
+      ],
+      "printedPages": [
+        263,
+        249
+      ],
+      "sourcePdf": "맨큐의 경제학 제 9판.pdf",
+      "answer": "",
+      "explanation": "(a) 경찰의 일반적인 순찰·억제 효과와 혼잡 없는 공개 농촌도로는 대체로 공공재다. 제설도 지역 주민에게 공동 편익을 주지만, 제설 뒤 도로가 혼잡하면 이용에는 경합성이 생긴다. 교육은 입학을 제한할 수 있고 좌석·교사 시간이 한정되어 사적 재화 성격이 있다. 무료로 개방한 혼잡한 도시 거리는 공유자원이며 비혼잡 상태에서는 공공재에 가깝다.\n(b) 정부는 교육의 외부편익을 반영하거나 접근성과 형평성을 높이는 등의 목적으로 배제 가능하거나 경합적인 서비스도 제공한다.",
+      "explanationSource": "학습용 자체 작성 해설 · 교재 공식 해설 아님",
+      "source": "『맨큐의 경제학 제9판』 · 교재 263, 249쪽 (PDF 295, 281쪽) · 필기 없는 원문"
+    },
+    {
+      "id": "11-application-2",
+      "chapter": 11,
+      "kind": "application",
+      "number": 2,
+      "images": [
+        "questions/final/11-application-2-1.webp",
+        "questions/final/11-application-2-2.webp"
+      ],
+      "pages": [
+        295
+      ],
+      "printedPages": [
+        263
+      ],
+      "sourcePdf": "맨큐의 경제학 제 9판.pdf",
+      "answer": "",
+      "explanation": "(a) 공개 불꽃놀이의 편익은 돈을 내지 않은 주민에게도 돌아간다. 이 긍정적 외부효과 때문에 시장 공급이 효율적인 양보다 작아질 수 있다.\n(b) 개방된 어장에서 어획하면 다른 어부의 어획 기회가 줄어든다. 부정적 외부효과가 발생해 자원의 이용량이 효율적인 양보다 커진다.",
+      "explanationSource": "학습용 자체 작성 해설 · 교재 공식 해설 아님",
+      "source": "『맨큐의 경제학 제9판』 · 교재 263쪽 (PDF 295쪽) · 필기 없는 원문"
+    },
+    {
+      "id": "11-application-3",
+      "chapter": 11,
+      "kind": "application",
+      "number": 3,
+      "images": [
+        "questions/final/11-application-3-1.webp"
+      ],
+      "pages": [
+        295
+      ],
+      "printedPages": [
+        263
+      ],
+      "sourcePdf": "맨큐의 경제학 제 9판.pdf",
+      "answer": "",
+      "explanation": "(a) 프레도는 무임승차자다.\n(b) 정부는 조세로 재원을 마련해 공영방송을 지원할 수 있다. 이때 사회적 편익과 비용을 비교한다.\n(c) 광고, 후원, 회원 서비스로 재원을 확보할 수 있다. 케이블·암호화 채널은 미가입자의 시청을 막아 구독료를 받을 수 있으므로 비혼잡하면 클럽재가 된다.",
+      "explanationSource": "학습용 자체 작성 해설 · 교재 공식 해설 아님",
+      "source": "『맨큐의 경제학 제9판』 · 교재 263쪽 (PDF 295쪽) · 필기 없는 원문"
+    },
+    {
+      "id": "11-application-4",
+      "chapter": 11,
+      "kind": "application",
+      "number": 4,
+      "images": [
+        "questions/final/11-application-4-1.webp"
+      ],
+      "pages": [
+        296
+      ],
+      "printedPages": [
+        264
+      ],
+      "sourcePdf": "맨큐의 경제학 제 9판.pdf",
+      "answer": "",
+      "explanation": "(a) 무료 접속에 제한이 없고 이용자가 적어 속도가 떨어지지 않으면 공공재에 가깝다.\n(b) 혼잡으로 접속 속도가 느려지면 경합성이 생긴다. 배제가 여전히 어렵다면 공유자원이다.\n(c) 개인이 추가 접속으로 다른 사람에게 주는 지체 비용을 무시해 과잉 사용이 생긴다. 혼잡 시간대 요금, 속도 제한, 접속 시간 제한 등으로 혼잡을 줄일 수 있다.",
+      "explanationSource": "학습용 자체 작성 해설 · 교재 공식 해설 아님",
+      "source": "『맨큐의 경제학 제9판』 · 교재 264쪽 (PDF 296쪽) · 필기 없는 원문"
+    },
+    {
+      "id": "11-application-5",
+      "chapter": 11,
+      "kind": "application",
+      "number": 5,
+      "images": [
+        "questions/final/11-application-5-1.webp",
+        "questions/final/11-application-5-2.webp"
+      ],
+      "pages": [
+        296
+      ],
+      "printedPages": [
+        264
+      ],
+      "sourcePdf": "맨큐의 경제학 제 9판.pdf",
+      "answer": "",
+      "explanation": "(a) 룸메이트 모두가 같은 화면을 볼 수 있고 방 안에서 시청을 막기 어렵다면, 룸메이트 집단 안에서 공공재다.\n(b) 편별 한계편익의 합은 17, 13, 9, 6, 4달러다. 8달러 이상의 편익을 주는 처음 3편을 본다.\n(c) 총비용 24달러를 나눠 각 6달러를 낸다. 드웨인·하비에르·샐만·크리스의 편익 합계는 18, 12, 6, 3달러여서 순잉여는 12, 6, 0, −3달러다.\n(d) 같은 순서로 10, 8, 4, 2달러를 부담하면 총 24달러를 모으면서 모두 이득을 본다. 실제로는 지불용의를 알아내기 어렵다.\n(e) 균등부담에서 드웨인은 1편당 2달러를 낸다. 네 번째와 다섯 번째 영화에 각각 4달러와 3달러의 가치를 느끼므로 두 편도 보고 싶어 한다. 보고한 편익 합계로 상영 편수를 정한다면 실제 4, 3달러 대신 두 편에 각각 6, 7달러 이상을 적어 합계가 편당 비용 8달러에 도달하도록 할 유인이 있다. 다른 사람들의 지불용의를 정확히 모르면 더 높게 보고할 수 있다.\n(f) 효율적인 공급에는 개인별 한계편익의 합이 필요하다. 분담과 결정 규칙에 따라 편익을 숨기거나 과장할 유인이 생긴다.",
+      "explanationSource": "학습용 자체 작성 해설 · 교재 공식 해설 아님",
+      "source": "『맨큐의 경제학 제9판』 · 교재 264쪽 (PDF 296쪽) · 필기 없는 원문"
+    },
+    {
+      "id": "11-application-6",
+      "chapter": 11,
+      "kind": "application",
+      "number": 6,
+      "images": [
+        "questions/final/11-application-6-1.webp"
+      ],
+      "pages": [
+        296
+      ],
+      "printedPages": [
+        264
+      ],
+      "sourcePdf": "맨큐의 경제학 제 9판.pdf",
+      "answer": "",
+      "explanation": "(a) 공개된 기초과학 지식은 공유해도 줄지 않고, 성과의 이용을 제한하기 어렵다. 공공재 성격이 강하고 기업이 사회 전체 편익을 회수하기 어려워 연구가 과소 공급된다.\n(b) 정부는 대학·연구소를 지원하거나 직접 연구를 수행하고 연구보조금 등을 지급한다.\n(c) 공개 지식이라면 외국 기업도 혜택을 볼 수 있다. 국내 기업의 우위가 생기려면 국내 인력·설비 등 보완요소나 접근 제한처럼 추가 조건이 필요하다.",
+      "explanationSource": "학습용 자체 작성 해설 · 교재 공식 해설 아님",
+      "source": "『맨큐의 경제학 제9판』 · 교재 264쪽 (PDF 296쪽) · 필기 없는 원문"
+    },
+    {
+      "id": "11-application-7",
+      "chapter": 11,
+      "kind": "application",
+      "number": 7,
+      "images": [
+        "questions/final/11-application-7-1.webp",
+        "questions/final/11-application-7-2.webp"
+      ],
+      "pages": [
+        296,
+        297
+      ],
+      "printedPages": [
+        264,
+        265
+      ],
+      "sourcePdf": "맨큐의 경제학 제 9판.pdf",
+      "answer": "",
+      "explanation": "(a) 베이포트의 편익은 50 + 100 + 300 = 450달러로 360달러보다 크다. 시행이 효율적이다.\n(b) 균등부담액은 120달러다. 캘리만 찬성하고 프랭크·조이는 반대하므로 부결된다.\n(c) 리버 하이츠의 편익은 20 + 140 + 160 = 320달러로 비용보다 작다.\n(d) 120달러씩 부담하면 베스·네드는 찬성하고 낸시는 반대해 가결된다.\n(e) 다수결은 지지자의 수를 세므로 편익과 손실의 크기를 놓칠 수 있다. 두 마을 모두 다수결 결과와 비용·편익분석 결과가 다르다.",
+      "explanationSource": "학습용 자체 작성 해설 · 교재 공식 해설 아님",
+      "source": "『맨큐의 경제학 제9판』 · 교재 264, 265쪽 (PDF 296, 297쪽) · 필기 없는 원문"
+    },
+    {
+      "id": "11-application-8",
+      "chapter": 11,
+      "kind": "application",
+      "number": 8,
+      "images": [
+        "questions/final/11-application-8-1.webp"
+      ],
+      "pages": [
+        297
+      ],
+      "printedPages": [
+        265
+      ],
+      "sourcePdf": "맨큐의 경제학 제 9판.pdf",
+      "answer": "",
+      "explanation": "고속도로에서 쓰레기를 버린 사람은 청소비와 미관 손실의 일부만 부담한다. 사유 마당은 소유자가 접근을 통제하고 깨끗한 마당의 편익과 관리 비용을 함께 부담하므로 청소 유인이 더 크다.",
+      "explanationSource": "학습용 자체 작성 해설 · 교재 공식 해설 아님",
+      "source": "『맨큐의 경제학 제9판』 · 교재 265쪽 (PDF 297쪽) · 필기 없는 원문"
+    },
+    {
+      "id": "11-application-9",
+      "chapter": 11,
+      "kind": "application",
+      "number": 9,
+      "images": [
+        "questions/final/11-application-9-1.webp"
+      ],
+      "pages": [
+        297
+      ],
+      "printedPages": [
+        265
+      ],
+      "sourcePdf": "맨큐의 경제학 제 9판.pdf",
+      "answer": "",
+      "explanation": "출퇴근 시간에는 한 사람이 더 탑승할 때 다른 승객의 혼잡과 지체가 커진다. 높은 혼잡 시간 요금은 이 비용을 반영하고 이동 시간을 조정할 수 있는 승객을 비혼잡 시간으로 유도한다.",
+      "explanationSource": "학습용 자체 작성 해설 · 교재 공식 해설 아님",
+      "source": "『맨큐의 경제학 제9판』 · 교재 265쪽 (PDF 297쪽) · 필기 없는 원문"
+    },
+    {
+      "id": "11-application-10",
+      "chapter": 11,
+      "kind": "application",
+      "number": 10,
+      "images": [
+        "questions/final/11-application-10-1.webp"
+      ],
+      "pages": [
+        297
+      ],
+      "printedPages": [
+        265
+      ],
+      "sourcePdf": "맨큐의 경제학 제 9판.pdf",
+      "answer": "",
+      "explanation": "지불용의를 그대로 쓰면 소득이 높은 사람이 안전에 더 많이 지출할 수 있다는 사실이 분석에 반영된다. 그것을 생명의 가치 차이로 해석하면 저소득 지역의 안전 개선을 과소평가할 수 있다. 예를 들어 공통의 위험 감소 가치를 적용한 뒤, 지역별 예상 사고 감소 건수와 비용을 비교하고 분배 효과를 별도로 검토할 수 있다.",
+      "explanationSource": "학습용 자체 작성 해설 · 교재 공식 해설 아님",
+      "source": "『맨큐의 경제학 제9판』 · 교재 265쪽 (PDF 297쪽) · 필기 없는 원문"
+    },
+    {
+      "id": "21-quiz-1",
+      "chapter": 21,
+      "kind": "quiz",
+      "number": 1,
+      "images": [
+        "questions/final/21-quiz-1-1.webp"
+      ],
+      "pages": [
+        535
+      ],
+      "printedPages": [
+        503
+      ],
+      "sourcePdf": "맨큐의 경제학 제 9판.pdf",
+      "answer": "a",
+      "explanation": "정답 A. 피자 가격이 오르면 피자 절편은 10개에서 100/12개로 감소하고 콜라 절편은 50개로 그대로다. 구매가능 영역이 안쪽으로 줄어든다.",
+      "explanationSource": "학습용 자체 작성 해설 · 교재 공식 해설 아님",
+      "source": "『맨큐의 경제학 제9판』 · 교재 503쪽 (PDF 535쪽) · 필기 없는 원문"
+    },
+    {
+      "id": "21-quiz-2",
+      "chapter": 21,
+      "kind": "quiz",
+      "number": 2,
+      "images": [
+        "questions/final/21-quiz-2-1.webp"
+      ],
+      "pages": [
+        535
+      ],
+      "printedPages": [
+        503
+      ],
+      "sourcePdf": "맨큐의 경제학 제 9판.pdf",
+      "answer": "d",
+      "explanation": "정답 D. 처음 절편은 피자 20개, 콜라 100개다. D의 절편은 피자 25개, 콜라 125개이고 가격 비율도 5로 동일하다.",
+      "explanationSource": "학습용 자체 작성 해설 · 교재 공식 해설 아님",
+      "source": "『맨큐의 경제학 제9판』 · 교재 503쪽 (PDF 535쪽) · 필기 없는 원문"
+    },
+    {
+      "id": "21-quiz-3",
+      "chapter": 21,
+      "kind": "quiz",
+      "number": 3,
+      "images": [
+        "questions/final/21-quiz-3-1.webp"
+      ],
+      "pages": [
+        540
+      ],
+      "printedPages": [
+        508
+      ],
+      "sourcePdf": "맨큐의 경제학 제 9판.pdf",
+      "answer": "d",
+      "explanation": "정답 D. 같은 무차별곡선 위의 재화 조합은 소비자에게 같은 만족을 준다. 총지출이나 두 상품의 수량은 서로 다를 수 있다.",
+      "explanationSource": "학습용 자체 작성 해설 · 교재 공식 해설 아님",
+      "source": "『맨큐의 경제학 제9판』 · 교재 508쪽 (PDF 540쪽) · 필기 없는 원문"
+    },
+    {
+      "id": "21-quiz-4",
+      "chapter": 21,
+      "kind": "quiz",
+      "number": 4,
+      "images": [
+        "questions/final/21-quiz-4-1.webp"
+      ],
+      "pages": [
+        540
+      ],
+      "printedPages": [
+        508
+      ],
+      "sourcePdf": "맨큐의 경제학 제 9판.pdf",
+      "answer": "b",
+      "explanation": "정답 B. 무차별곡선 기울기의 절댓값은 효용을 일정하게 유지하면서 두 재화를 바꿀 의사가 있는 비율인 한계대체율이다.",
+      "explanationSource": "학습용 자체 작성 해설 · 교재 공식 해설 아님",
+      "source": "『맨큐의 경제학 제9판』 · 교재 508쪽 (PDF 540쪽) · 필기 없는 원문"
+    },
+    {
+      "id": "21-quiz-5",
+      "chapter": 21,
+      "kind": "quiz",
+      "number": 5,
+      "images": [
+        "questions/final/21-quiz-5-1.webp"
+      ],
+      "pages": [
+        548
+      ],
+      "printedPages": [
+        516
+      ],
+      "sourcePdf": "맨큐의 경제학 제 9판.pdf",
+      "answer": "b",
+      "explanation": "정답 B. 두 사람 모두 내부해에서 셔츠 한 장에 대해 모자 100/50 = 2개를 포기할 의향이 있다. 소비량은 달라도 마주하는 상대가격은 같다.",
+      "explanationSource": "학습용 자체 작성 해설 · 교재 공식 해설 아님",
+      "source": "『맨큐의 경제학 제9판』 · 교재 516쪽 (PDF 548쪽) · 필기 없는 원문"
+    },
+    {
+      "id": "21-quiz-6",
+      "chapter": 21,
+      "kind": "quiz",
+      "number": 6,
+      "images": [
+        "questions/final/21-quiz-6-1.webp",
+        "questions/final/21-quiz-6-2.webp"
+      ],
+      "pages": [
+        548
+      ],
+      "printedPages": [
+        516
+      ],
+      "sourcePdf": "맨큐의 경제학 제 9판.pdf",
+      "answer": "d",
+      "explanation": "정답 D. 피넛버터 가격 상승은 구매력을 낮춘다. 두 재화 모두 정상재이므로 소득효과만 따지면 두 재화 소비가 모두 줄어든다.",
+      "explanationSource": "학습용 자체 작성 해설 · 교재 공식 해설 아님",
+      "source": "『맨큐의 경제학 제9판』 · 교재 516쪽 (PDF 548쪽) · 필기 없는 원문"
+    },
+    {
+      "id": "21-quiz-7",
+      "chapter": 21,
+      "kind": "quiz",
+      "number": 7,
+      "images": [
+        "questions/final/21-quiz-7-1.webp"
+      ],
+      "pages": [
+        548
+      ],
+      "printedPages": [
+        516
+      ],
+      "sourcePdf": "맨큐의 경제학 제 9판.pdf",
+      "answer": "c",
+      "explanation": "정답 C. 만족을 고정하면 상대적으로 비싸진 포도주를 덜 사고 상대적으로 싸진 빵을 더 산다.",
+      "explanationSource": "학습용 자체 작성 해설 · 교재 공식 해설 아님",
+      "source": "『맨큐의 경제학 제9판』 · 교재 516쪽 (PDF 548쪽) · 필기 없는 원문"
+    },
+    {
+      "id": "21-quiz-8",
+      "chapter": 21,
+      "kind": "quiz",
+      "number": 8,
+      "images": [
+        "questions/final/21-quiz-8-1.webp"
+      ],
+      "pages": [
+        558
+      ],
+      "printedPages": [
+        526
+      ],
+      "sourcePdf": "맨큐의 경제학 제 9판.pdf",
+      "answer": "c",
+      "explanation": "정답 C. 바닷가재 가격이 오르면 대체효과는 바닷가재를 줄이고 치킨을 늘린다. 구매력 하락도 정상재인 바닷가재를 줄이고 열등재인 치킨을 늘린다.",
+      "explanationSource": "학습용 자체 작성 해설 · 교재 공식 해설 아님",
+      "source": "『맨큐의 경제학 제9판』 · 교재 526쪽 (PDF 558쪽) · 필기 없는 원문"
+    },
+    {
+      "id": "21-quiz-9",
+      "chapter": 21,
+      "kind": "quiz",
+      "number": 9,
+      "images": [
+        "questions/final/21-quiz-9-1.webp"
+      ],
+      "pages": [
+        558
+      ],
+      "printedPages": [
+        526
+      ],
+      "sourcePdf": "맨큐의 경제학 제 9판.pdf",
+      "answer": "c",
+      "explanation": "정답 C. 가격 상승의 대체효과는 파스타 소비를 줄인다. 총소비가 증가하려면 구매력 하락이 열등재 파스타의 소비를 그보다 더 크게 늘려야 한다.",
+      "explanationSource": "학습용 자체 작성 해설 · 교재 공식 해설 아님",
+      "source": "『맨큐의 경제학 제9판』 · 교재 526쪽 (PDF 558쪽) · 필기 없는 원문"
+    },
+    {
+      "id": "21-quiz-10",
+      "chapter": 21,
+      "kind": "quiz",
+      "number": 10,
+      "images": [
+        "questions/final/21-quiz-10-1.webp"
+      ],
+      "pages": [
+        558
+      ],
+      "printedPages": [
+        526
+      ],
+      "sourcePdf": "맨큐의 경제학 제 9판.pdf",
+      "answer": "d",
+      "explanation": "정답 D. 임금이 오르면 대체효과는 비싸진 여가를 줄여 근로를 늘린다. 여가를 늘리는 소득효과보다 이 효과가 크면 노동 공급곡선이 우상향한다.",
+      "explanationSource": "학습용 자체 작성 해설 · 교재 공식 해설 아님",
+      "source": "『맨큐의 경제학 제9판』 · 교재 526쪽 (PDF 558쪽) · 필기 없는 원문"
+    },
+    {
+      "id": "21-quiz-11",
+      "chapter": 21,
+      "kind": "quiz",
+      "number": 11,
+      "images": [
+        "questions/final/21-quiz-11-1.webp"
+      ],
+      "pages": [
+        558
+      ],
+      "printedPages": [
+        526
+      ],
+      "sourcePdf": "맨큐의 경제학 제 9판.pdf",
+      "answer": "b",
+      "explanation": "정답 B. 이자율 하락으로 미래 소비의 현재 비용이 올라 대체효과가 미래 소비를 줄인다. 순저축자는 구매력도 낮아져 정상재인 미래 소비를 더 줄인다.",
+      "explanationSource": "학습용 자체 작성 해설 · 교재 공식 해설 아님",
+      "source": "『맨큐의 경제학 제9판』 · 교재 526쪽 (PDF 558쪽) · 필기 없는 원문"
+    },
+    {
+      "id": "21-application-1",
+      "chapter": 21,
+      "kind": "application",
+      "number": 1,
+      "images": [
+        "questions/final/21-application-1-1.webp"
+      ],
+      "pages": [
+        560
+      ],
+      "printedPages": [
+        528
+      ],
+      "sourcePdf": "맨큐의 경제학 제 9판.pdf",
+      "answer": "",
+      "explanation": "(a) 가로축 커피, 세로축 크루아상으로 그린다. 커피 가격 상승은 크루아상 절편을 그대로 두고 커피 절편을 왼쪽으로 옮겨 예산선을 가파르게 한다.\n(b) 새 예산선과 평행하고 처음 무차별곡선에 접하는 보상 예산선을 그린다. 대체효과는 커피를 줄이고 크루아상을 늘린다. 정상재 두 품목 모두 구매력 하락으로 소비가 준다. 크루아상의 대체효과가 더 크면 새 최적점은 초기점보다 왼쪽 위에 있다.\n(c) 크루아상의 소득효과가 더 크면 두 재화가 모두 줄어 최적점은 초기점의 왼쪽 아래에 있다.",
+      "explanationSource": "학습용 자체 작성 해설 · 교재 공식 해설 아님",
+      "source": "『맨큐의 경제학 제9판』 · 교재 528쪽 (PDF 560쪽) · 필기 없는 원문"
+    },
+    {
+      "id": "21-application-2",
+      "chapter": 21,
+      "kind": "application",
+      "number": 2,
+      "images": [
+        "questions/final/21-application-2-1.webp",
+        "questions/final/21-application-2-2.webp"
+      ],
+      "pages": [
+        560
+      ],
+      "printedPages": [
+        528
+      ],
+      "sourcePdf": "맨큐의 경제학 제 9판.pdf",
+      "answer": "",
+      "explanation": "(a) 코카콜라와 펩시콜라는 대체재, 스키와 바인딩은 보완재에 가깝다.\n(b) 콜라 두 종류는 서로 대신 마실 수 있어 무차별곡선이 직선에 가깝다. 스키와 바인딩은 함께 사용하므로 무차별곡선이 원점 쪽으로 강하게 굽고 완전보완재라면 직각이다.\n(c) 상대가격이 변할 때 대체할 수 있는 콜라의 소비 조합이 더 민감하게 반응한다.",
+      "explanationSource": "학습용 자체 작성 해설 · 교재 공식 해설 아님",
+      "source": "『맨큐의 경제학 제9판』 · 교재 528쪽 (PDF 560쪽) · 필기 없는 원문"
+    },
+    {
+      "id": "21-application-3",
+      "chapter": 21,
+      "kind": "application",
+      "number": 3,
+      "images": [
+        "questions/final/21-application-3-1.webp"
+      ],
+      "pages": [
+        560
+      ],
+      "printedPages": [
+        528
+      ],
+      "sourcePdf": "맨큐의 경제학 제 9판.pdf",
+      "answer": "",
+      "explanation": "(a) 가로축 피자, 세로축 소다로 두고 초기 예산선과 접점 A를 그린다. 새 예산선은 피자 절편이 늘고 소다 절편이 줄어 평평해지며, 문제의 조건에 따라 같은 무차별곡선의 B에 접한다.\n(b) 만족도가 고정되어 표준적인 경우 피자는 늘고 소다는 준다. A에서 B까지의 이동은 대체효과다.\n(c) 엄격히 볼록한 선호와 서로 다른 접점을 가정하면 A는 새 예산선 바깥에 있으므로 구입할 수 없다. 동일 최적점이나 직선 구간 같은 특수한 선호에서는 경계에 놓일 수 있다.",
+      "explanationSource": "학습용 자체 작성 해설 · 교재 공식 해설 아님",
+      "source": "『맨큐의 경제학 제9판』 · 교재 528쪽 (PDF 560쪽) · 필기 없는 원문"
+    },
+    {
+      "id": "21-application-4",
+      "chapter": 21,
+      "kind": "application",
+      "number": 4,
+      "images": [
+        "questions/final/21-application-4-1.webp",
+        "questions/final/21-application-4-2.webp"
+      ],
+      "pages": [
+        560,
+        561
+      ],
+      "printedPages": [
+        528,
+        529
+      ],
+      "sourcePdf": "맨큐의 경제학 제 9판.pdf",
+      "answer": "",
+      "explanation": "(a) 두 재화에 예산을 모두 쓰고 가격이 고정이면 소득 증가 후 두 소비량이 모두 감소할 수 없다. 지출이 오히려 감소하기 때문이다.\n(b) 치즈가 싸지면 대체효과는 치즈 소비를 늘리고 과자 소비를 줄인다. 높아진 구매력은 정상재 치즈를 늘리고 열등재 과자를 줄인다. 두 효과의 방향이 같아 치즈는 늘고 과자는 준다.",
+      "explanationSource": "학습용 자체 작성 해설 · 교재 공식 해설 아님",
+      "source": "『맨큐의 경제학 제9판』 · 교재 528, 529쪽 (PDF 560, 561쪽) · 필기 없는 원문"
+    },
+    {
+      "id": "21-application-5",
+      "chapter": 21,
+      "kind": "application",
+      "number": 5,
+      "images": [
+        "questions/final/21-application-5-1.webp"
+      ],
+      "pages": [
+        561
+      ],
+      "printedPages": [
+        529
+      ],
+      "sourcePdf": "맨큐의 경제학 제 9판.pdf",
+      "answer": "",
+      "explanation": "(a) 가로축 우유 M, 세로축 쿠키 K라면 2M + 4K = 100이다. 절편은 M=50, K=25이고 기울기는 −1/2이다.\n(b) 2.2M + 4.4K = 110은 기존 식에 1.1을 곱한 식이다. 구매가능 집합과 선호가 같으므로 최적 조합은 그대로다.",
+      "explanationSource": "학습용 자체 작성 해설 · 교재 공식 해설 아님",
+      "source": "『맨큐의 경제학 제9판』 · 교재 529쪽 (PDF 561쪽) · 필기 없는 원문"
+    },
+    {
+      "id": "21-application-6",
+      "chapter": 21,
+      "kind": "application",
+      "number": 6,
+      "images": [
+        "questions/final/21-application-6-1.webp"
+      ],
+      "pages": [
+        561
+      ],
+      "printedPages": [
+        529
+      ],
+      "sourcePdf": "맨큐의 경제학 제 9판.pdf",
+      "answer": "",
+      "explanation": "(a) 참. 가격 상승의 대체효과를 뒤집으려면 구매력 하락이 해당 재화의 소비를 늘려야 하므로 기펜재는 열등재다.\n(b) 거짓. 열등재여도 소득효과가 대체효과보다 작으면 가격 상승 시 소비량은 감소한다.",
+      "explanationSource": "학습용 자체 작성 해설 · 교재 공식 해설 아님",
+      "source": "『맨큐의 경제학 제9판』 · 교재 529쪽 (PDF 561쪽) · 필기 없는 원문"
+    },
+    {
+      "id": "21-application-7",
+      "chapter": 21,
+      "kind": "application",
+      "number": 7,
+      "images": [
+        "questions/final/21-application-7-1.webp"
+      ],
+      "pages": [
+        561
+      ],
+      "printedPages": [
+        529
+      ],
+      "sourcePdf": "맨큐의 경제학 제 9판.pdf",
+      "answer": "",
+      "explanation": "(a) 가로축 컵라면 R, 세로축 구내식당 식사 M이면 1.5R + 6M = 60이다. 절편은 (40, 0), (0, 10)이고 각각 30달러를 쓰므로 A=(20, 5)이다.\n(b) 새 예산선은 2R + 6M = 60이고 가로절편은 30이다. 식사에 18달러, 라면에 42달러를 써 B=(21, 3)이 된다.\n(c) 컵라면 가격이 1.50달러에서 2달러로 올랐는데도 소비는 20개에서 21개로 늘었다. 열등재 컵라면의 소득효과가 대체효과를 압도했다.\n(d) 가로축 수량, 세로축 가격에 (20, 1.50), (21, 2)를 표시한다. 이 구간의 수요는 우상향하므로 기펜재의 사례다.",
+      "explanationSource": "학습용 자체 작성 해설 · 교재 공식 해설 아님",
+      "source": "『맨큐의 경제학 제9판』 · 교재 529쪽 (PDF 561쪽) · 필기 없는 원문"
+    },
+    {
+      "id": "21-application-8",
+      "chapter": 21,
+      "kind": "application",
+      "number": 8,
+      "images": [
+        "questions/final/21-application-8-1.webp",
+        "questions/final/21-application-8-2.webp"
+      ],
+      "pages": [
+        561
+      ],
+      "printedPages": [
+        529
+      ],
+      "sourcePdf": "맨큐의 경제학 제 9판.pdf",
+      "answer": "",
+      "explanation": "(a) 가로축 여가 L, 세로축 소비 C, 총시간 T, 임금 w, 비근로소득 0이면 세전 C=w(T−L), 세후 C=0.85w(T−L)이다. 여가 절편은 T로 같고 소비 절편이 15% 낮아진다.\n(b) 세후 임금 하락은 여가를 싸게 만들어 대체효과로 근로를 줄인다. 여가가 정상재라면 구매력 하락에 따른 소득효과는 여가를 줄이고 근로를 늘린다. 상대적 크기에 따라 근로시간이 늘거나 줄거나 그대로일 수 있다.",
+      "explanationSource": "학습용 자체 작성 해설 · 교재 공식 해설 아님",
+      "source": "『맨큐의 경제학 제9판』 · 교재 529쪽 (PDF 561쪽) · 필기 없는 원문"
+    },
+    {
+      "id": "21-application-9",
+      "chapter": 21,
+      "kind": "application",
+      "number": 9,
+      "images": [
+        "questions/final/21-application-9-1.webp"
+      ],
+      "pages": [
+        561
+      ],
+      "printedPages": [
+        529
+      ],
+      "sourcePdf": "맨큐의 경제학 제 9판.pdf",
+      "answer": "",
+      "explanation": "여가 L을 가로축, 소비 C를 세로축으로 둔다. C=w(100−L)이고 세 선은 (100, 0)을 공유한다. 소비 절편은 각각 1,200, 1,600, 2,000달러다.\n12→16달러에서는 대체효과가 우세해 최적 여가가 줄고, 16→20달러에서는 소득효과가 우세해 최적 여가가 늘도록 접점을 그린다. 예를 들어 접점의 여가가 60→50→55시간이면 근로는 40→50→45시간이다. 각 예산선에서 해당 접점을 지나는 무차별곡선을 그린다.",
+      "explanationSource": "학습용 자체 작성 해설 · 교재 공식 해설 아님",
+      "source": "『맨큐의 경제학 제9판』 · 교재 529쪽 (PDF 561쪽) · 필기 없는 원문"
+    },
+    {
+      "id": "21-application-10",
+      "chapter": 21,
+      "kind": "application",
+      "number": 10,
+      "images": [
+        "questions/final/21-application-10-1.webp"
+      ],
+      "pages": [
+        561
+      ],
+      "printedPages": [
+        529
+      ],
+      "sourcePdf": "맨큐의 경제학 제 9판.pdf",
+      "answer": "",
+      "explanation": "소비가 정상재라면 임금이 오를 때 대체효과와 소득효과가 모두 소비를 늘리므로 감소할 수 없다. 소비가 열등재라면 구매력 증가로 소비가 줄어드는 소득효과가 대체효과보다 클 때 소비가 감소할 수 있다. 근로시간이 감소해도 임금 상승분 때문에 소비는 늘 수 있으므로 두 변수를 구분한다.",
+      "explanationSource": "학습용 자체 작성 해설 · 교재 공식 해설 아님",
+      "source": "『맨큐의 경제학 제9판』 · 교재 529쪽 (PDF 561쪽) · 필기 없는 원문"
+    },
+    {
+      "id": "21-application-11",
+      "chapter": 21,
+      "kind": "application",
+      "number": 11,
+      "images": [
+        "questions/final/21-application-11-1.webp"
+      ],
+      "pages": [
+        561
+      ],
+      "printedPages": [
+        529
+      ],
+      "sourcePdf": "맨큐의 경제학 제 9판.pdf",
+      "answer": "",
+      "explanation": "해당 재화 가격이 오르면 대체효과가 그 재화의 수요량을 줄인다. 소득 증가가 수요를 감소시키지 않는 재화는 구매력 하락으로 수요가 증가하지 않는다. 따라서 소득효과가 대체효과를 상쇄하지 못한다.",
+      "explanationSource": "학습용 자체 작성 해설 · 교재 공식 해설 아님",
+      "source": "『맨큐의 경제학 제9판』 · 교재 529쪽 (PDF 561쪽) · 필기 없는 원문"
+    },
+    {
+      "id": "21-application-12",
+      "chapter": 21,
+      "kind": "application",
+      "number": 12,
+      "images": [
+        "questions/final/21-application-12-1.webp"
+      ],
+      "pages": [
+        561
+      ],
+      "printedPages": [
+        529
+      ],
+      "sourcePdf": "맨큐의 경제학 제 9판.pdf",
+      "answer": "",
+      "explanation": "사과와 배의 달러당 한계효용은 각각 사과 MU/1, 배 MU/2다. 클레어와 알렉스는 (6, 6), (3, 3)으로 같아서 내부해 조건을 만족한다. 필 (6, 3)과 헤일리 (6, 1.5)는 배 지출을 줄여 사과를 늘리고, 루크 (3, 6)는 사과 지출을 줄여 배를 늘리면 효용이 높아진다.",
+      "explanationSource": "학습용 자체 작성 해설 · 교재 공식 해설 아님",
+      "source": "『맨큐의 경제학 제9판』 · 교재 529쪽 (PDF 561쪽) · 필기 없는 원문"
+    },
+    {
+      "id": "23-quiz-1",
+      "chapter": 23,
+      "kind": "quiz",
+      "number": 1,
+      "images": [
+        "questions/final/23-quiz-1-1.webp"
+      ],
+      "pages": [
+        592
+      ],
+      "printedPages": [
+        560
+      ],
+      "sourcePdf": "맨큐의 경제학 제 9판.pdf",
+      "answer": "c",
+      "explanation": "교재 정답 C. 여기서 말하는 두 총액은 같은 생산을 보는 두 방법이다. 구매자 지출은 판매자 수입이므로 GDP = 총소득 = 총지출이다. 보기의 ‘합’이라는 표현대로 총소득과 총지출을 더하면 두 번 계산하게 된다.",
+      "explanationSource": "학습용 자체 작성 해설 · 교재 공식 해설 아님",
+      "source": "『맨큐의 경제학 제9판』 · 교재 560쪽 (PDF 592쪽) · 필기 없는 원문"
+    },
+    {
+      "id": "23-quiz-2",
+      "chapter": 23,
+      "kind": "quiz",
+      "number": 2,
+      "images": [
+        "questions/final/23-quiz-2-1.webp"
+      ],
+      "pages": [
+        592
+      ],
+      "printedPages": [
+        560
+      ],
+      "sourcePdf": "맨큐의 경제학 제 9판.pdf",
+      "answer": "d",
+      "explanation": "정답 D. 케이크라는 최종 재화에 10달러, 과외라는 최종 서비스에 30달러를 지출했으므로 GDP는 40달러다.",
+      "explanationSource": "학습용 자체 작성 해설 · 교재 공식 해설 아님",
+      "source": "『맨큐의 경제학 제9판』 · 교재 560쪽 (PDF 592쪽) · 필기 없는 원문"
+    },
+    {
+      "id": "23-quiz-3",
+      "chapter": 23,
+      "kind": "quiz",
+      "number": 3,
+      "images": [
+        "questions/final/23-quiz-3-1.webp"
+      ],
+      "pages": [
+        596
+      ],
+      "printedPages": [
+        564
+      ],
+      "sourcePdf": "맨큐의 경제학 제 9판.pdf",
+      "answer": "b",
+      "explanation": "정답 B. 핫도그 30개의 시장가치는 30×2 = 60달러다. 햄버거 15개도 15×4 = 60달러다.",
+      "explanationSource": "학습용 자체 작성 해설 · 교재 공식 해설 아님",
+      "source": "『맨큐의 경제학 제9판』 · 교재 564쪽 (PDF 596쪽) · 필기 없는 원문"
+    },
+    {
+      "id": "23-quiz-4",
+      "chapter": 23,
+      "kind": "quiz",
+      "number": 4,
+      "images": [
+        "questions/final/23-quiz-4-1.webp",
+        "questions/final/23-quiz-4-2.webp"
+      ],
+      "pages": [
+        596
+      ],
+      "printedPages": [
+        564
+      ],
+      "sourcePdf": "맨큐의 경제학 제 9판.pdf",
+      "answer": "c",
+      "explanation": "정답 C. 스웨터 두 장의 가치 80달러를 계산한다. 판매한 1장은 소비, 재고 1장은 투자다. 양털은 중간재여서 따로 더하지 않는다.",
+      "explanationSource": "학습용 자체 작성 해설 · 교재 공식 해설 아님",
+      "source": "『맨큐의 경제학 제9판』 · 교재 564쪽 (PDF 596쪽) · 필기 없는 원문"
+    },
+    {
+      "id": "23-quiz-5",
+      "chapter": 23,
+      "kind": "quiz",
+      "number": 5,
+      "images": [
+        "questions/final/23-quiz-5-1.webp"
+      ],
+      "pages": [
+        596
+      ],
+      "printedPages": [
+        564
+      ],
+      "sourcePdf": "맨큐의 경제학 제 9판.pdf",
+      "answer": "b",
+      "explanation": "정답 B. 수업이라는 서비스가 일본에서 생산되므로 생산자의 국적과 관계없이 일본 GDP에 포함된다.",
+      "explanationSource": "학습용 자체 작성 해설 · 교재 공식 해설 아님",
+      "source": "『맨큐의 경제학 제9판』 · 교재 564쪽 (PDF 596쪽) · 필기 없는 원문"
+    },
+    {
+      "id": "23-quiz-6",
+      "chapter": 23,
+      "kind": "quiz",
+      "number": 6,
+      "images": [
+        "questions/final/23-quiz-6-1.webp"
+      ],
+      "pages": [
+        599
+      ],
+      "printedPages": [
+        567
+      ],
+      "sourcePdf": "맨큐의 경제학 제 9판.pdf",
+      "answer": "d",
+      "explanation": "정답 D. 연금은 구매 대가 없이 지급되는 이전지출이다. 비행기 수출, 공장 건설, 경찰 서비스는 당기 국내 생산을 반영한다.",
+      "explanationSource": "학습용 자체 작성 해설 · 교재 공식 해설 아님",
+      "source": "『맨큐의 경제학 제9판』 · 교재 567쪽 (PDF 599쪽) · 필기 없는 원문"
+    },
+    {
+      "id": "23-quiz-7",
+      "chapter": 23,
+      "kind": "quiz",
+      "number": 7,
+      "images": [
+        "questions/final/23-quiz-7-1.webp",
+        "questions/final/23-quiz-7-2.webp"
+      ],
+      "pages": [
+        599
+      ],
+      "printedPages": [
+        567
+      ],
+      "sourcePdf": "맨큐의 경제학 제 9판.pdf",
+      "answer": "c",
+      "explanation": "정답 C. 구두 구입액만큼 소비가 증가하고 수입 증가로 순수출이 같은 금액만큼 감소한다. 두 효과가 상쇄되어 미국 GDP는 변하지 않는다.",
+      "explanationSource": "학습용 자체 작성 해설 · 교재 공식 해설 아님",
+      "source": "『맨큐의 경제학 제9판』 · 교재 567쪽 (PDF 599쪽) · 필기 없는 원문"
+    },
+    {
+      "id": "23-quiz-8",
+      "chapter": 23,
+      "kind": "quiz",
+      "number": 8,
+      "images": [
+        "questions/final/23-quiz-8-1.webp"
+      ],
+      "pages": [
+        599
+      ],
+      "printedPages": [
+        567
+      ],
+      "sourcePdf": "맨큐의 경제학 제 9판.pdf",
+      "answer": "a",
+      "explanation": "정답 A. 교재의 미국 GDP 구성표에서 가장 큰 항목은 가계 소비다.",
+      "explanationSource": "학습용 자체 작성 해설 · 교재 공식 해설 아님",
+      "source": "『맨큐의 경제학 제9판』 · 교재 567쪽 (PDF 599쪽) · 필기 없는 원문"
+    },
+    {
+      "id": "23-quiz-9",
+      "chapter": 23,
+      "kind": "quiz",
+      "number": 9,
+      "images": [
+        "questions/final/23-quiz-9-1.webp"
+      ],
+      "pages": [
+        604
+      ],
+      "printedPages": [
+        572
+      ],
+      "sourcePdf": "맨큐의 경제학 제 9판.pdf",
+      "answer": "a",
+      "explanation": "정답 A. 첫해 가격인 2달러를 두 해에 적용한다. 실질 GDP가 20달러에서 24달러로 늘어 증가율은 20%다.",
+      "explanationSource": "학습용 자체 작성 해설 · 교재 공식 해설 아님",
+      "source": "『맨큐의 경제학 제9판』 · 교재 572쪽 (PDF 604쪽) · 필기 없는 원문"
+    },
+    {
+      "id": "23-quiz-10",
+      "chapter": 23,
+      "kind": "quiz",
+      "number": 10,
+      "images": [
+        "questions/final/23-quiz-10-1.webp"
+      ],
+      "pages": [
+        604
+      ],
+      "printedPages": [
+        572
+      ],
+      "sourcePdf": "맨큐의 경제학 제 9판.pdf",
+      "answer": "b",
+      "explanation": "교재 정답 B. 실질 GDP는 생산량 증가율과 같은 5% 증가한다. 명목 GDP는 가격과 수량을 정확히 곱하면 1.05×0.95 = 0.9975로 0.25% 감소한다. 보기 중 B는 1차 근사에서 명목 변화율을 0%로 본 경우다.",
+      "explanationSource": "학습용 자체 작성 해설 · 교재 공식 해설 아님",
+      "source": "『맨큐의 경제학 제9판』 · 교재 572쪽 (PDF 604쪽) · 필기 없는 원문"
+    },
+    {
+      "id": "23-quiz-11",
+      "chapter": 23,
+      "kind": "quiz",
+      "number": 11,
+      "images": [
+        "questions/final/23-quiz-11-1.webp"
+      ],
+      "pages": [
+        609
+      ],
+      "printedPages": [
+        577
+      ],
+      "sourcePdf": "맨큐의 경제학 제 9판.pdf",
+      "answer": "c",
+      "explanation": "정답 C. 학교에서 제공하던 교육 서비스는 GDP에 들어가고, 가정 내에서 자기 자녀에게 제공하는 무급 교육은 시장 생산으로 집계되지 않는다.",
+      "explanationSource": "학습용 자체 작성 해설 · 교재 공식 해설 아님",
+      "source": "『맨큐의 경제학 제9판』 · 교재 577쪽 (PDF 609쪽) · 필기 없는 원문"
+    },
+    {
+      "id": "23-quiz-12",
+      "chapter": 23,
+      "kind": "quiz",
+      "number": 12,
+      "images": [
+        "questions/final/23-quiz-12-1.webp"
+      ],
+      "pages": [
+        609
+      ],
+      "printedPages": [
+        577
+      ],
+      "sourcePdf": "맨큐의 경제학 제 9판.pdf",
+      "answer": "c",
+      "explanation": "정답 C. 생산의 시장가치에는 활동으로 생긴 환경 파괴가 직접 차감되지 않는다. 환경 피해 때문에 후생이 낮아져도 GDP는 증가할 수 있다.",
+      "explanationSource": "학습용 자체 작성 해설 · 교재 공식 해설 아님",
+      "source": "『맨큐의 경제학 제9판』 · 교재 577쪽 (PDF 609쪽) · 필기 없는 원문"
+    },
+    {
+      "id": "23-application-1",
+      "chapter": 23,
+      "kind": "application",
+      "number": 1,
+      "images": [
+        "questions/final/23-application-1-1.webp"
+      ],
+      "pages": [
+        611
+      ],
+      "printedPages": [
+        579
+      ],
+      "sourcePdf": "맨큐의 경제학 제 9판.pdf",
+      "answer": "",
+      "explanation": "(a) 국산 냉장고는 C. (b) 신축 주택은 I. (c) 기존 주택 매매는 당기 생산이 아니다. 새로 제공된 중개서비스가 있다면 그 대가는 별도로 포함한다. (d) 이발 서비스는 C.\n(e) 자동차가 기존 재고였다면 판매 때 C가 증가하고 재고투자 I가 같은 금액 감소한다. (f) 렌터카 회사의 신규 차량은 영업 자본이므로 I. (g) 고속도로 재포장 작업은 G.\n(h) 연금 지급은 이전지출이다. (i) 수입 와인은 C 증가와 NX 감소가 상쇄된다. (j) 오하이오 공장 확장은 미국 내 생산 시설에 대한 I다.",
+      "explanationSource": "학습용 자체 작성 해설 · 교재 공식 해설 아님",
+      "source": "『맨큐의 경제학 제9판』 · 교재 579쪽 (PDF 611쪽) · 필기 없는 원문"
+    },
+    {
+      "id": "23-application-2",
+      "chapter": 23,
+      "kind": "application",
+      "number": 2,
+      "images": [
+        "questions/final/23-application-2-1.webp"
+      ],
+      "pages": [
+        611
+      ],
+      "printedPages": [
+        579
+      ],
+      "sourcePdf": "맨큐의 경제학 제 9판.pdf",
+      "answer": "",
+      "explanation": "디플레이터 = 100×명목 GDP/실질 GDP를 각 행에 적용한다. 빈칸은 1970년 디플레이터 40, 1980년 명목 3,000, 1990년 실질 6,000이다.\n기준연도인 2000년은 실질 8,000, 디플레이터 100이다. 2010년 실질 7,500, 2020년 명목 30,000, 2030년 디플레이터 250이다.",
+      "explanationSource": "학습용 자체 작성 해설 · 교재 공식 해설 아님",
+      "source": "『맨큐의 경제학 제9판』 · 교재 579쪽 (PDF 611쪽) · 필기 없는 원문"
+    },
+    {
+      "id": "23-application-3",
+      "chapter": 23,
+      "kind": "application",
+      "number": 3,
+      "images": [
+        "questions/final/23-application-3-1.webp"
+      ],
+      "pages": [
+        611
+      ],
+      "printedPages": [
+        579
+      ],
+      "sourcePdf": "맨큐의 경제학 제 9판.pdf",
+      "answer": "",
+      "explanation": "사회보장 급여 지급은 현재 생산된 재화나 서비스를 구입한 대가가 아니므로 정부구입 G에 들어가지 않는다. 수급자가 받은 돈으로 당기 생산된 소비재를 사면 그 거래는 C에 반영된다.",
+      "explanationSource": "학습용 자체 작성 해설 · 교재 공식 해설 아님",
+      "source": "『맨큐의 경제학 제9판』 · 교재 579쪽 (PDF 611쪽) · 필기 없는 원문"
+    },
+    {
+      "id": "23-application-4",
+      "chapter": 23,
+      "kind": "application",
+      "number": 4,
+      "images": [
+        "questions/final/23-application-4-1.webp"
+      ],
+      "pages": [
+        611
+      ],
+      "printedPages": [
+        579
+      ],
+      "sourcePdf": "맨큐의 경제학 제 9판.pdf",
+      "answer": "",
+      "explanation": "중고품의 생산은 최초 생산 시점의 GDP에 이미 포함됐다. 같은 물건이 다시 팔릴 때마다 가격을 합산하면 신규 생산이 없더라도 GDP가 올라 생산과 후생의 관계가 왜곡된다. 새로 제공된 수리·중개 서비스는 당기 생산이다.",
+      "explanationSource": "학습용 자체 작성 해설 · 교재 공식 해설 아님",
+      "source": "『맨큐의 경제학 제9판』 · 교재 579쪽 (PDF 611쪽) · 필기 없는 원문"
+    },
+    {
+      "id": "23-application-5",
+      "chapter": 23,
+      "kind": "application",
+      "number": 5,
+      "images": [
+        "questions/final/23-application-5-1.webp",
+        "questions/final/23-application-5-2.webp"
+      ],
+      "pages": [
+        611
+      ],
+      "printedPages": [
+        579
+      ],
+      "sourcePdf": "맨큐의 경제학 제 9판.pdf",
+      "answer": "",
+      "explanation": "(a) (명목 GDP, 실질 GDP, 디플레이터)는 2020년 (200, 200, 100), 2021년 (400, 400, 100), 2022년 (800, 400, 200)이다. 실질 GDP는 우유 1달러, 꿀 2달러의 기준연도 가격으로 계산한다.\n(b) 2021년 변화율은 (100%, 100%, 0%), 2022년은 (100%, 0%, 100%)이다. 첫해에는 수량만 두 배, 다음 해에는 가격만 두 배가 된다.\n(c) 시장 생산과 소비 가능량을 기준으로 2021년에 후생이 더 많이 증가했다. 2022년에는 실질 생산이 변하지 않았다.",
+      "explanationSource": "학습용 자체 작성 해설 · 교재 공식 해설 아님",
+      "source": "『맨큐의 경제학 제9판』 · 교재 579쪽 (PDF 611쪽) · 필기 없는 원문"
+    },
+    {
+      "id": "23-application-6",
+      "chapter": 23,
+      "kind": "application",
+      "number": 6,
+      "images": [
+        "questions/final/23-application-6-1.webp"
+      ],
+      "pages": [
+        611
+      ],
+      "printedPages": [
+        579
+      ],
+      "sourcePdf": "맨큐의 경제학 제 9판.pdf",
+      "answer": "",
+      "explanation": "(a) 명목 GDP는 12, 20, 30달러다. (b) 실질 GDP는 기준가격 4달러를 써 12, 16, 20달러다. (c) 디플레이터는 100, 125, 150이다.\n(d) 실질 성장률은 (20/16−1)×100 = 25%다. (e) 인플레이션율은 (150/125−1)×100 = 20%다.\n(f) 재화가 하나라면 실질 성장률은 수량 변화율(5/4−1), 인플레이션은 단가 변화율(6/5−1)로 바로 계산된다.",
+      "explanationSource": "학습용 자체 작성 해설 · 교재 공식 해설 아님",
+      "source": "『맨큐의 경제학 제9판』 · 교재 579쪽 (PDF 611쪽) · 필기 없는 원문"
+    },
+    {
+      "id": "23-application-7",
+      "chapter": 23,
+      "kind": "application",
+      "number": 7,
+      "images": [
+        "questions/final/23-application-7-1.webp",
+        "questions/final/23-application-7-2.webp"
+      ],
+      "pages": [
+        611,
+        612
+      ],
+      "printedPages": [
+        579,
+        580
+      ],
+      "sourcePdf": "맨큐의 경제학 제 9판.pdf",
+      "answer": "",
+      "explanation": "(a) 교재의 20년 복리 공식으로 명목 GDP의 연평균 증가율은 (20,501/9,063)^(1/20)−1 ≈ 4.17%다.\n(b) 디플레이터의 연평균 증가율은 (110.4/75.3)^(1/20)−1 ≈ 1.93%다.\n(c–d) 명목 GDP를 디플레이터/100으로 나누면 1998년 약 12,036, 2018년 약 18,570(10억 달러)이다.\n(e–f) 실질 GDP의 연평균 성장률은 약 2.19%다. 가격 수준도 상승했기 때문에 명목 증가율이 실질 증가율보다 높다.",
+      "explanationSource": "학습용 자체 작성 해설 · 교재 공식 해설 아님",
+      "source": "『맨큐의 경제학 제9판』 · 교재 579, 580쪽 (PDF 611, 612쪽) · 필기 없는 원문"
+    },
+    {
+      "id": "23-application-8",
+      "chapter": 23,
+      "kind": "application",
+      "number": 8,
+      "images": [
+        "questions/final/23-application-8-1.webp"
+      ],
+      "pages": [
+        612
+      ],
+      "printedPages": [
+        580
+      ],
+      "sourcePdf": "맨큐의 경제학 제 9판.pdf",
+      "answer": "",
+      "explanation": "풀이 예시(한국은행 발표 기준). 2026년 3분기 속보에서 실질 GDP는 전기 대비 1.0%, 전년 동기 대비 3.4% 증가했다. 전기 대비 민간소비 −0.2%, 정부소비 +1.9%, 건설투자 +0.7%, 설비투자 +4.1%, 수출 +2.3%, 수입 +2.4%였다. 민간소비가 줄었지만 투자와 수출이 늘었다.\n명목과 실질을 같은 분기로 비교하려면 2026년 2분기 국민소득 잠정 발표를 이용할 수 있다. 전기 대비 명목 GDP는 9.2%, 실질 GDP는 0.6% 증가했고, GDP 디플레이터는 전년 동기 대비 21.9% 올랐다. 기간과 비교 기준을 표시하고 속보치·잠정치를 구분한다.",
+      "explanationSource": "학습용 자체 작성 해설 · 교재 공식 해설 아님",
+      "references": [
+        {
+          "title": "한국은행 · 2026년 3분기 실질 GDP 속보 설명",
+          "url": "https://www.bok.or.kr/portal/bbs/B0000170/view.do?menuNo=200060&nttId=11065963"
+        },
+        {
+          "title": "한국은행 · 2026년 2분기 국민소득 잠정 설명",
+          "url": "https://www.bok.or.kr/portal/bbs/B0000170/view.do?menuNo=200060&nttId=11064548"
+        }
+      ],
+      "source": "『맨큐의 경제학 제9판』 · 교재 580쪽 (PDF 612쪽) · 필기 없는 원문"
+    },
+    {
+      "id": "23-application-9",
+      "chapter": 23,
+      "kind": "application",
+      "number": 9,
+      "images": [
+        "questions/final/23-application-9-1.webp"
+      ],
+      "pages": [
+        612
+      ],
+      "printedPages": [
+        580
+      ],
+      "sourcePdf": "맨큐의 경제학 제 9판.pdf",
+      "answer": "",
+      "explanation": "(a) GDP는 최종재인 빵의 가격 180달러다. 밀과 밀가루는 중간재다.\n(b) 농부의 부가가치는 100달러, 방앗간은 150−100 = 50달러, 제과점은 180−150 = 30달러다.\n(c) 부가가치 합계 100 + 50 + 30 = 180달러로 최종재 가치와 같다.",
+      "explanationSource": "학습용 자체 작성 해설 · 교재 공식 해설 아님",
+      "source": "『맨큐의 경제학 제9판』 · 교재 580쪽 (PDF 612쪽) · 필기 없는 원문"
+    },
+    {
+      "id": "23-application-10",
+      "chapter": 23,
+      "kind": "application",
+      "number": 10,
+      "images": [
+        "questions/final/23-application-10-1.webp",
+        "questions/final/23-application-10-2.webp",
+        "questions/final/23-application-10-figure.webp"
+      ],
+      "pages": [
+        612,
+        608
+      ],
+      "printedPages": [
+        580,
+        576
+      ],
+      "sourcePdf": "맨큐의 경제학 제 9판.pdf",
+      "answer": "",
+      "explanation": "자가소비 생산이 시장 생산 통계에 덜 잡히면 GDP는 그 생산으로 얻는 후생을 과소평가한다. 가정 내 식품 생산의 비중이 인도에서 더 크다면, 표의 1인당 GDP가 보여주는 미국과 인도의 후생 격차가 실제보다 크게 보일 수 있다. 표 23.3의 1인당 실질 GDP는 미국 54,941달러, 인도 6,353달러로 약 8.6배 차이다. 표의 기대수명은 80세와 69세다. 비교할 때는 비시장 활동의 규모와 기대수명·교육 등 다른 삶의 질 지표도 함께 살펴야 한다.",
+      "explanationSource": "학습용 자체 작성 해설 · 교재 공식 해설 아님",
+      "source": "『맨큐의 경제학 제9판』 · 교재 580, 576쪽 (PDF 612, 608쪽) · 필기 없는 원문"
+    },
+    {
+      "id": "23-application-11",
+      "chapter": 23,
+      "kind": "application",
+      "number": 11,
+      "images": [
+        "questions/final/23-application-11-1.webp"
+      ],
+      "pages": [
+        612
+      ],
+      "printedPages": [
+        580
+      ],
+      "sourcePdf": "맨큐의 경제학 제 9판.pdf",
+      "answer": "",
+      "explanation": "(a) 여성의 유급 근로가 늘면 시장 생산과 소득이 늘어 측정 GDP가 증가한다. 이전에 무급으로 하던 일을 시장에서 구입해도 GDP가 늘어난다.\n(b) 가사노동이나 여가가 줄면 그 손실까지 반영하는 후생 지표의 증가 폭은 GDP보다 작을 수 있다.\n(c) 일자리 선택 확대, 독립적 소득, 보육 부담 등의 효과도 있다. 시간사용조사와 대체 서비스의 임금으로 일부를 추정할 수 있지만 개인별 가치 차이까지 하나의 지표로 반영하기는 어렵다.",
+      "explanationSource": "학습용 자체 작성 해설 · 교재 공식 해설 아님",
+      "source": "『맨큐의 경제학 제9판』 · 교재 580쪽 (PDF 612쪽) · 필기 없는 원문"
+    },
+    {
+      "id": "23-application-12",
+      "chapter": 23,
+      "kind": "application",
+      "number": 12,
+      "images": [
+        "questions/final/23-application-12-1.webp"
+      ],
+      "pages": [
+        612
+      ],
+      "printedPages": [
+        580
+      ],
+      "sourcePdf": "맨큐의 경제학 제 9판.pdf",
+      "answer": "",
+      "explanation": "(a) 판매세를 포함해 고객이 지불한 400달러가 시장가격 기준 GDP다. (b) 해외 소득이 없으므로 GNP도 400달러이며, 감가상각 50달러를 빼면 국민순생산은 350달러다.\n(c) 9판 563쪽의 국민소득 정의에 따라 통계상 불일치를 0으로 놓으면 350달러다. 판매세 30달러를 제외해 얻는 320달러는 요소비용 기준 수치다.\n(d–e) 교재식으로 유보액 100달러와 정부에 납부한 판매세 30달러를 제외하면 개인에게 귀속되는 소득은 220달러다. 소득세 70달러를 빼면 개인가처분소득은 150달러다.",
+      "explanationSource": "학습용 자체 작성 해설 · 교재 공식 해설 아님",
+      "source": "『맨큐의 경제학 제9판』 · 교재 580쪽 (PDF 612쪽) · 필기 없는 원문"
+    },
+    {
+      "id": "24-quiz-1",
+      "chapter": 24,
+      "kind": "quiz",
+      "number": 1,
+      "images": [
+        "questions/final/24-quiz-1-1.webp"
+      ],
+      "pages": [
+        621
+      ],
+      "printedPages": [
+        589
+      ],
+      "sourcePdf": "맨큐의 경제학 제 9판.pdf",
+      "answer": "c",
+      "explanation": "정답 C. CPI와 GDP 디플레이터는 모두 가격수준을 측정한다. CPI는 소비 묶음, 디플레이터는 당해 국내 생산 묶음을 대상으로 한다.",
+      "explanationSource": "학습용 자체 작성 해설 · 교재 공식 해설 아님",
+      "source": "『맨큐의 경제학 제9판』 · 교재 589쪽 (PDF 621쪽) · 필기 없는 원문"
+    },
+    {
+      "id": "24-quiz-2",
+      "chapter": 24,
+      "kind": "quiz",
+      "number": 2,
+      "images": [
+        "questions/final/24-quiz-2-1.webp"
+      ],
+      "pages": [
+        621
+      ],
+      "printedPages": [
+        589
+      ],
+      "sourcePdf": "맨큐의 경제학 제 9판.pdf",
+      "answer": "b",
+      "explanation": "정답 B. 교재의 미국 소비 장바구니에서 주거가 가장 큰 비중을 차지한다.",
+      "explanationSource": "학습용 자체 작성 해설 · 교재 공식 해설 아님",
+      "source": "『맨큐의 경제학 제9판』 · 교재 589쪽 (PDF 621쪽) · 필기 없는 원문"
+    },
+    {
+      "id": "24-quiz-3",
+      "chapter": 24,
+      "kind": "quiz",
+      "number": 3,
+      "images": [
+        "questions/final/24-quiz-3-1.webp"
+      ],
+      "pages": [
+        621
+      ],
+      "printedPages": [
+        589
+      ],
+      "sourcePdf": "맨큐의 경제학 제 9판.pdf",
+      "answer": "d",
+      "explanation": "정답 D. 군납품은 가계가 구입하는 소비 묶음에 없지만 국내에서 생산된 최종재다. 따라서 GDP 디플레이터에는 반영된다.",
+      "explanationSource": "학습용 자체 작성 해설 · 교재 공식 해설 아님",
+      "source": "『맨큐의 경제학 제9판』 · 교재 589쪽 (PDF 621쪽) · 필기 없는 원문"
+    },
+    {
+      "id": "24-quiz-4",
+      "chapter": 24,
+      "kind": "quiz",
+      "number": 4,
+      "images": [
+        "questions/final/24-quiz-4-1.webp"
+      ],
+      "pages": [
+        621
+      ],
+      "printedPages": [
+        589
+      ],
+      "sourcePdf": "맨큐의 경제학 제 9판.pdf",
+      "answer": "a",
+      "explanation": "정답 A. 고정 묶음은 소비자가 비싸진 품목의 소비를 줄이고 상대적으로 저렴한 품목으로 바꾸는 행동을 놓친다. 예전 묶음을 그대로 사는 비용 상승률은 실제 생계비 상승률을 과대평가할 수 있다.",
+      "explanationSource": "학습용 자체 작성 해설 · 교재 공식 해설 아님",
+      "source": "『맨큐의 경제학 제9판』 · 교재 589쪽 (PDF 621쪽) · 필기 없는 원문"
+    },
+    {
+      "id": "24-quiz-5",
+      "chapter": 24,
+      "kind": "quiz",
+      "number": 5,
+      "images": [
+        "questions/final/24-quiz-5-1.webp"
+      ],
+      "pages": [
+        628
+      ],
+      "printedPages": [
+        596
+      ],
+      "sourcePdf": "맨큐의 경제학 제 9판.pdf",
+      "answer": "d",
+      "explanation": "정답 D. 같은 구매력의 현재 금액은 600×(300/200) = 900달러다.",
+      "explanationSource": "학습용 자체 작성 해설 · 교재 공식 해설 아님",
+      "source": "『맨큐의 경제학 제9판』 · 교재 596쪽 (PDF 628쪽) · 필기 없는 원문"
+    },
+    {
+      "id": "24-quiz-6",
+      "chapter": 24,
+      "kind": "quiz",
+      "number": 6,
+      "images": [
+        "questions/final/24-quiz-6-1.webp",
+        "questions/final/24-quiz-6-2.webp"
+      ],
+      "pages": [
+        628
+      ],
+      "printedPages": [
+        596
+      ],
+      "sourcePdf": "맨큐의 경제학 제 9판.pdf",
+      "answer": "c",
+      "explanation": "정답 C. 지역별 주택·주거 서비스 가격 차이가 대표적인 생계비 차이의 원인이다.",
+      "explanationSource": "학습용 자체 작성 해설 · 교재 공식 해설 아님",
+      "source": "『맨큐의 경제학 제9판』 · 교재 596쪽 (PDF 628쪽) · 필기 없는 원문"
+    },
+    {
+      "id": "24-quiz-7",
+      "chapter": 24,
+      "kind": "quiz",
+      "number": 7,
+      "images": [
+        "questions/final/24-quiz-7-1.webp"
+      ],
+      "pages": [
+        628
+      ],
+      "printedPages": [
+        596
+      ],
+      "sourcePdf": "맨큐의 경제학 제 9판.pdf",
+      "answer": "d",
+      "explanation": "정답 D. 명목이자율은 (2,100/2,000−1)×100 = 5%이고, 물가상승률은 (204/200−1)×100 = 2%다. 실질이자율은 근사 3%, 정확히 약 2.94%다.",
+      "explanationSource": "학습용 자체 작성 해설 · 교재 공식 해설 아님",
+      "source": "『맨큐의 경제학 제9판』 · 교재 596쪽 (PDF 628쪽) · 필기 없는 원문"
+    },
+    {
+      "id": "24-application-1",
+      "chapter": 24,
+      "kind": "application",
+      "number": 1,
+      "images": [
+        "questions/final/24-application-1-1.webp"
+      ],
+      "pages": [
+        631
+      ],
+      "printedPages": [
+        599
+      ],
+      "sourcePdf": "맨큐의 경제학 제 9판.pdf",
+      "answer": "",
+      "explanation": "같은 나라에서 같은 기준으로 작성한 출생연도 CPI와 비교 시점 CPI를 찾는다. 현재 금액은 100달러×(현재 CPI/출생연도 CPI)다. 예를 들어 두 지수가 100과 125라면 125달러가 필요하다.\n달러 구매력을 비교할 때는 미국 CPI를 사용하고, 직접 고른 물건의 가격 변화와 CPI 환산액이 다른 이유는 그 물건과 전체 장바구니의 가격이 다르게 움직이기 때문이다.",
+      "explanationSource": "학습용 자체 작성 해설 · 교재 공식 해설 아님",
+      "references": [
+        {
+          "title": "미국 노동통계국 · CPI 구매력 계산기",
+          "url": "https://www.bls.gov/data/inflation_calculator.htm"
+        }
+      ],
+      "source": "『맨큐의 경제학 제9판』 · 교재 599쪽 (PDF 631쪽) · 필기 없는 원문"
+    },
+    {
+      "id": "24-application-2",
+      "chapter": 24,
+      "kind": "application",
+      "number": 2,
+      "images": [
+        "questions/final/24-application-2-1.webp"
+      ],
+      "pages": [
+        631
+      ],
+      "printedPages": [
+        599
+      ],
+      "sourcePdf": "맨큐의 경제학 제 9판.pdf",
+      "answer": "",
+      "explanation": "(a) 콜리플라워·브로콜리·당근의 단가는 2020년 (2, 1.50, 0.10), 2021년 (3, 1.50, 0.20)달러다.\n(b) 기준연도 묶음 (100, 50, 500)을 유지한다. 2020년 비용은 325달러, 2021년 같은 묶음 비용은 475달러다. CPI는 각각 100과 146.15다.\n(c) 2021년 인플레이션율은 (475/325−1)×100 ≈ 46.15%다.",
+      "explanationSource": "학습용 자체 작성 해설 · 교재 공식 해설 아님",
+      "source": "『맨큐의 경제학 제9판』 · 교재 599쪽 (PDF 631쪽) · 필기 없는 원문"
+    },
+    {
+      "id": "24-application-3",
+      "chapter": 24,
+      "kind": "application",
+      "number": 3,
+      "images": [
+        "questions/final/24-application-3-1.webp"
+      ],
+      "pages": [
+        631
+      ],
+      "printedPages": [
+        599
+      ],
+      "sourcePdf": "맨큐의 경제학 제 9판.pdf",
+      "answer": "",
+      "explanation": "(a) 테니스공은 0%, 골프공은 50%, 게토레이는 100% 올랐다.\n(b) 기준연도 장바구니 비용은 2×100 + 4×100 + 1×200 = 800달러다. 새 가격으로 같은 수량을 평가하면 1,200달러여서 상승률은 50%다.\n(c) 용량 증가만큼 품질을 보정하거나 같은 용량의 가격을 비교한다. 보정하면 병당 가격만 비교했을 때보다 상승률이 낮아진다.\n(d) 새로운 맛은 선택의 폭을 넓힌다. 기존 묶음만 쓰면 이 편익을 반영하기 어렵고 실제 생계비 상승을 과대평가할 수 있다. 주어진 정보만으로 조정 폭을 계산할 수는 없다.",
+      "explanationSource": "학습용 자체 작성 해설 · 교재 공식 해설 아님",
+      "source": "『맨큐의 경제학 제9판』 · 교재 599쪽 (PDF 631쪽) · 필기 없는 원문"
+    },
+    {
+      "id": "24-application-4",
+      "chapter": 24,
+      "kind": "application",
+      "number": 4,
+      "images": [
+        "questions/final/24-application-4-1.webp"
+      ],
+      "pages": [
+        631
+      ],
+      "printedPages": [
+        599
+      ],
+      "sourcePdf": "맨큐의 경제학 제 9판.pdf",
+      "answer": "",
+      "explanation": "풀이 예시. 국가데이터처의 2026년 10월 보도자료에서 총지수는 117.42에서 120.73으로 올라 전년 같은 달보다 2.8% 상승했다. 지출목적별 12개 대분류 중 교통이 6.8%로 가장 많이 올랐고 주류·담배는 0.0%로 가장 낮았다. 대분류에서는 하락이 없었지만 세부 항목인 과일과 채소·해조는 각각 7.3%, 9.5% 하락했다.\n완료된 달력연도를 비교하면 2025년 연간 총지수는 전년 대비 2.1% 상승했다. 대분류 중 기타 상품·서비스는 +4.5%, 통신은 −1.0%였다. 월별 전년동월비와 연평균 전년비를 구분한다.",
+      "explanationSource": "학습용 자체 작성 해설 · 교재 공식 해설 아님",
+      "references": [
+        {
+          "title": "국가데이터처 · 2026년 10월 소비자물가동향",
+          "url": "https://www.mods.go.kr/board.es?act=view&bid=213&list_no=447801&mid=a10301040100"
+        },
+        {
+          "title": "국가데이터처 · 2025년 연간 소비자물가동향",
+          "url": "https://mods.go.kr/board.es?act=view&bid=213&list_no=442792&mid=a10301040100"
+        }
+      ],
+      "source": "『맨큐의 경제학 제9판』 · 교재 599쪽 (PDF 631쪽) · 필기 없는 원문"
+    },
+    {
+      "id": "24-application-5",
+      "chapter": 24,
+      "kind": "application",
+      "number": 5,
+      "images": [
+        "questions/final/24-application-5-1.webp"
+      ],
+      "pages": [
+        631
+      ],
+      "printedPages": [
+        599
+      ],
+      "sourcePdf": "맨큐의 경제학 제 9판.pdf",
+      "answer": "",
+      "explanation": "(a) 고정 묶음(노래방 기계 1대, CD 3장)의 비용은 70달러에서 96달러로 증가했다. CPI 방식 상승률은 (96/70−1)×100 ≈ 37.14%다.\n(b) 2021년 명목 GDP는 60×12 + 12×50 = 1,320달러, 실질 GDP는 40×12 + 10×50 = 980달러다. 디플레이터는 134.69로 상승률은 약 34.69%다.\n(c) 두 지수는 수량 가중치가 다르다. 당해 묶음에서는 가격 상승률이 상대적으로 낮은 CD의 비중이 더 크다.",
+      "explanationSource": "학습용 자체 작성 해설 · 교재 공식 해설 아님",
+      "source": "『맨큐의 경제학 제9판』 · 교재 599쪽 (PDF 631쪽) · 필기 없는 원문"
+    },
+    {
+      "id": "24-application-6",
+      "chapter": 24,
+      "kind": "application",
+      "number": 6,
+      "images": [
+        "questions/final/24-application-6-1.webp"
+      ],
+      "pages": [
+        631
+      ],
+      "printedPages": [
+        599
+      ],
+      "sourcePdf": "맨큐의 경제학 제 9판.pdf",
+      "answer": "",
+      "explanation": "(a) 휴대전화 발명은 신상품 등장. (b) 에어백은 자동차의 안전성 개선이므로 품질 변화다.\n(c) 상대적으로 싸진 PC로 소비가 옮겨가는 것은 대체 편의다. (d) 같은 시리얼 상자에 건포도가 늘면 구성·품질 변화다.\n(e) 휘발유가 비싸지자 연비 높은 차로 바꾸는 것은 대체 행동이다. 고정 장바구니는 이런 조정을 충분히 반영하지 못할 수 있다.",
+      "explanationSource": "학습용 자체 작성 해설 · 교재 공식 해설 아님",
+      "source": "『맨큐의 경제학 제9판』 · 교재 599쪽 (PDF 631쪽) · 필기 없는 원문"
+    },
+    {
+      "id": "24-application-7",
+      "chapter": 24,
+      "kind": "application",
+      "number": 7,
+      "images": [
+        "questions/final/24-application-7-1.webp"
+      ],
+      "pages": [
+        631
+      ],
+      "printedPages": [
+        599
+      ],
+      "sourcePdf": "맨큐의 경제학 제 9판.pdf",
+      "answer": "",
+      "explanation": "(a) 달걀 가격은 (1.77/0.88−1)×100 ≈ 101.1% 상승했다. (b) 시간당 임금은 (22.36/6.57−1)×100 ≈ 240.3% 상승했다.\n(c) 필요한 노동시간은 가격/시간당 임금×60이다. 1980년 약 8.04분, 2018년 약 4.75분이다.\n(d) 같은 시간 동안 벌어 살 수 있는 달걀의 수가 늘었으므로 달걀 기준 구매력은 상승했다.",
+      "explanationSource": "학습용 자체 작성 해설 · 교재 공식 해설 아님",
+      "source": "『맨큐의 경제학 제9판』 · 교재 599쪽 (PDF 631쪽) · 필기 없는 원문"
+    },
+    {
+      "id": "24-application-8",
+      "chapter": 24,
+      "kind": "application",
+      "number": 8,
+      "images": [
+        "questions/final/24-application-8-1.webp"
+      ],
+      "pages": [
+        632
+      ],
+      "printedPages": [
+        600
+      ],
+      "sourcePdf": "맨큐의 경제학 제 9판.pdf",
+      "answer": "",
+      "explanation": "(a) 노년층이 대표 장바구니와 같은 소비를 하고 CPI가 실제 생계비 상승률을 과대평가한다면, 급여 인상률이 필요한 보상률보다 커져 구매력이 높아진다.\n(b) 의료비 비중을 반영한 노년층 생계비 지수를 만들어 실제 급여 증가율과 비교한다. 노년층의 물가상승률이 급여 인상률을 넘으면 구매력이 떨어지고, 그보다 낮으면 구매력이 높아진다.",
+      "explanationSource": "학습용 자체 작성 해설 · 교재 공식 해설 아님",
+      "source": "『맨큐의 경제학 제9판』 · 교재 600쪽 (PDF 632쪽) · 필기 없는 원문"
+    },
+    {
+      "id": "24-application-9",
+      "chapter": 24,
+      "kind": "application",
+      "number": 9,
+      "images": [
+        "questions/final/24-application-9-1.webp"
+      ],
+      "pages": [
+        632
+      ],
+      "printedPages": [
+        600
+      ],
+      "sourcePdf": "맨큐의 경제학 제 9판.pdf",
+      "answer": "",
+      "explanation": "(a) 실질이자율 ≈ 고정 명목이자율 − 실제 인플레이션율이므로 예상보다 낮아진다.\n(b) 채무자는 실질 구매력이 낮아진 돈으로 갚아 이득을 보고 은행은 실질 수익이 줄어든다.\n(c) 1960년대의 고정금리 차입자는 1970년대 예상 밖의 높은 물가로 실질 상환 부담이 줄었다. 고정 금리를 받은 은행의 실질 수익은 예상보다 낮았다.",
+      "explanationSource": "학습용 자체 작성 해설 · 교재 공식 해설 아님",
+      "source": "『맨큐의 경제학 제9판』 · 교재 600쪽 (PDF 632쪽) · 필기 없는 원문"
+    }
+  ]
+}
