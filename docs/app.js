@@ -174,8 +174,8 @@ $('#import').onchange = async e => {
 };
 
 function loadRange(range) {
-  const file = range === 'final' ? 'final-data.json' : 'data.json';
-  ranges[range] ??= fetch(`${file}?v=20261113`).then(response => {
+  const file = range === 'final' ? 'final-data.json?v=20261201' : 'data.json?v=20261113';
+  ranges[range] ??= fetch(file).then(response => {
     if (!response.ok) throw Error('문제 데이터를 불러오지 못했습니다.');
     return response.json();
   }).catch(error => {
