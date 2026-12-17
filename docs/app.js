@@ -5,7 +5,9 @@ const key = 'mankiw-study-v1';
 const labels = {quiz: '간단한 퀴즈', application: '응용 문제', ox: '개념 OX'};
 const ranges = {};
 const priorExamIds = new Set(["10-quiz-2","10-quiz-5","10-application-9","11-quiz-2","11-quiz-4","11-application-7","21-quiz-5","21-quiz-10","23-quiz-7","23-application-9","24-quiz-4","24-quiz-7","26-quiz-4","26-quiz-7","26-application-5","27-quiz-1","27-quiz-5","27-application-9"]);
-const priorExamBadge = q => activeRange === 'final' && priorExamIds.has(q.id)
+const priorExamBadge = q => activeRange === 'final' && q.restored
+  ? ' <span class="topic-pill" title="수강생 후기 기반 복원 · 공식 원문 아님">기출·복원</span>'
+  : activeRange === 'final' && priorExamIds.has(q.id)
   ? ' <span class="topic-pill" title="수강생 시험 후기 기준" aria-label="기출 (수강생 시험 후기 기준)">기출</span>' : '';
 let activeRange, rangeRequest = 0;
 let data, chapter = 'all', kind = 'all', filter = 'all', selected = null, order = null, records = {}, reviewId = null;
@@ -101,8 +103,10 @@ function card(qs) {
   }
   const r = record(q), index = qs.indexOf(q), graded = autoGraded(q);
   const meta = q.source || `${q.chapter}장 ${data.chapters[q.chapter]} · 교재 ${[...new Set(q.pages.map(p => p - 26))].join(', ')}쪽 (PDF ${[...new Set(q.pages)].join(', ')}쪽)`;
-  const prompt = q.kind === 'ox'
-    ? `<div class="ox-prompt"><span class="topic-pill">${safe(q.topic)}</span><p>${safe(q.statement)}</p><span class="note">문장이 옳으면 O, 틀리면 X를 선택하세요.</span></div>`
+  const prompt = q.statement && q.kind !== 'ox'
+    ? `<div class="ox-prompt">${paragraphs(q.statement)}${q.options ? `<ol type="A">${q.options.map(s => `<li>${safe(s)}</li>`).join('')}</ol>` : ''}</div>`
+    : q.kind === 'ox'
+    ? `<div class="ox-prompt">${q.topic ? `<span class="topic-pill">${safe(q.topic)}</span>` : ''}<p>${safe(q.statement)}</p><span class="note">문장이 옳으면 O, 틀리면 X를 선택하세요.</span></div>`
     : `<div class="source-images">${q.images.map((src, i) => `<img src="${safe(src)}" alt="${q.chapter}장 ${labels[q.kind]} ${q.number} 원문 ${i + 1}" loading="eager">`).join('')}</div>`;
   $('#card').innerHTML = `
     <div class="card-top"><span class="badge">CHAPTER ${String(q.chapter).padStart(2, '0')} · ${q.kind === 'ox' ? 'CONCEPT OX' : q.kind === 'quiz' ? 'QUICK QUIZ' : 'APPLICATION'}</span><button class="bookmark" id="bookmark" aria-label="북마크 ${r.bookmark ? '해제' : '추가'}" aria-pressed="${!!r.bookmark}">${r.bookmark ? '★' : '☆'}</button></div>
@@ -178,10 +182,14 @@ $('#import').onchange = async e => {
 
 function loadRange(range) {
   const file = range === 'final' ? 'final-data.json?v=20261201' : 'data.json?v=20261113';
-  ranges[range] ??= fetch(file).then(response => {
+  const read = path => fetch(path).then(response => {
     if (!response.ok) throw Error('문제 데이터를 불러오지 못했습니다.');
     return response.json();
-  }).catch(error => {
+  });
+  const combine = (base, add) => ({...base, scope: base.scope + ' · 29·30장 포함', chapters: {...base.chapters, ...add.chapters}, questions: [...base.questions, ...add.questions]});
+  ranges[range] ??= (range === 'final'
+    ? Promise.all([read(file), read('final-supplement.json?v=20261218-2')]).then(([base, add]) => combine(base, add))
+    : read(file)).catch(error => {
     delete ranges[range];
     throw error;
   });
@@ -200,10 +208,10 @@ async function selectRange(range) {
     chapter = 'all'; kind = 'all'; filter = 'all';
     selected = null; order = null; reviewId = null;
     $('#filter').value = 'all';
-    $('#filter option[value="wrong"]').textContent = final ? '오답 (퀴즈)' : '오답 (퀴즈·OX)';
+    $('#filter option[value="wrong"]').textContent = '오답 (퀴즈·OX)';
     $$('#types button').forEach(button => {
       const all = button.dataset.kind === 'all';
-      button.hidden = final && button.dataset.kind === 'ox';
+      button.hidden = button.dataset.kind === 'ox' && !data.questions.some(q => q.kind === 'ox');
       button.classList.toggle('active', all);
       button.setAttribute('aria-pressed', String(all));
     });
@@ -214,7 +222,7 @@ async function selectRange(range) {
     $('#midterm-sources').hidden = final;
     const count = kind => data.questions.filter(q => q.kind === kind).length;
     $('#inventory').textContent = final
-      ? `교재 퀴즈 ${count('quiz')}문항 · 응용 문제 ${count('application')}문항`
+      ? `전체 ${data.questions.length}문항 · 퀴즈 ${count('quiz')} · OX ${count('ox')} · 응용 ${count('application')}`
       : `교재 ${count('quiz') + count('application')}문항 해설 · 개념 OX ${count('ox')}문항`;
     render();
     window.Exam.setScope(data, range);
