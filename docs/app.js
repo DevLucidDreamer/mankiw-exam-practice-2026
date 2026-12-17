@@ -4,17 +4,23 @@ const $$ = s => document.querySelectorAll(s);
 const key = 'mankiw-study-v1';
 const labels = {quiz: '간단한 퀴즈', application: '응용 문제', ox: '개념 OX'};
 const ranges = {};
+const focusKey = 'mankiw-final-focus-v1';
+const focusIds = ["10-quiz-2","10-quiz-5","10-application-9","11-quiz-2","11-quiz-4","11-application-7","21-quiz-5","21-quiz-10","23-quiz-7","23-application-9","24-quiz-4","24-quiz-7","26-quiz-4","26-quiz-7","26-application-5","27-quiz-1","27-quiz-5","27-application-9"];
+const focusOverrides = {"10-application-9":{"id":"10-application-9","prompt":"세 공장의 현재 배출량은 A 30, B 40, C 20단위다. 1단위 감축비용은 각각 20, 30, 10달러로 일정하다. 배출 상한을 총 60단위로 낮추려고 공장마다 20단위의 배출권을 지급했다. 거래를 허용할 때 어느 공장이 얼마나 감축하고 거래하며, 감축비용은 얼마인가? 거래 금지 시 비용 증가분도 구하시오.","explanation":"총 30단위 감축이 필요하다. 최저비용으로는 C가 20, A가 10, B는 0을 감축한다. C가 남는 배출권 20개를 B에 팔고, A는 자기 몫을 쓴다. 감축비용 20×10 + 10×20 = 400달러. 거래 금지 시 A 10, B 20을 감축해 800달러이므로 400달러가 더 든다.","statement":"세 공장의 현재 배출량은 A 30, B 40, C 20단위다. 1단위 감축비용은 각각 20, 30, 10달러로 일정하다. 배출 상한을 총 60단위로 낮추려고 공장마다 20단위의 배출권을 지급했다. 거래를 허용할 때 어느 공장이 얼마나 감축하고 거래하며, 감축비용은 얼마인가? 거래 금지 시 비용 증가분도 구하시오.","images":[],"restored":false,"source":"교재 사진에서 확인한 유형 · 지문 재구성","explanationSource":"학습용 자체 작성 해설"},"11-application-7":{"id":"11-application-7","prompt":"두 도시가 각각 비용 360달러의 공동 행사를 검토한다. 첫 도시 주민 세 명의 지불의사액은 50·100·300달러, 둘째 도시는 20·140·160달러다. 도시별로 (1) 비용·편익 분석 결과, (2) 비용을 3명이 똑같이 부담할 때 다수결 결과를 구하고, 두 판단이 다른 이유를 설명하시오.","explanation":"첫 도시 편익 450 > 비용 360으로 시행이 효율적이다. 개인 부담은 120이므로 300인 사람만 찬성하여 부결된다. 둘째 도시 편익은 320 < 360으로 시행하지 않는 편이 효율적이지만, 140과 160인 두 명이 찬성해 가결된다. 다수결은 사람 수를 세고 비용·편익 분석은 편익과 비용의 크기를 비교한다.","statement":"두 도시가 각각 비용 360달러의 공동 행사를 검토한다. 첫 도시 주민 세 명의 지불의사액은 50·100·300달러, 둘째 도시는 20·140·160달러다. 도시별로 (1) 비용·편익 분석 결과, (2) 비용을 3명이 똑같이 부담할 때 다수결 결과를 구하고, 두 판단이 다른 이유를 설명하시오.","images":[],"restored":false,"source":"교재 사진에서 확인한 유형 · 지문 재구성","explanationSource":"학습용 자체 작성 해설"},"23-application-9":{"id":"23-application-9","prompt":"같은 해에 국내 농가가 밀을 100달러에 방앗간에 팔았다. 방앗간은 만든 밀가루를 150달러에 제과점으로 넘겼고, 제과점은 빵을 만들어 가계에 180달러에 판매했다. 제시된 재료 외에는 중간 투입물이 없다. (1) 최종재 방식 GDP, (2) 생산 단계별 부가가치, (3) 부가가치 합계가 GDP와 같은 이유를 설명하시오.","explanation":"(1) 최종재인 빵만 포함하여 GDP는 180달러다. (2) 농가 100, 방앗간 150−100=50, 제과점 180−150=30달러. (3) 부가가치 합계 100+50+30=180달러. 밀·밀가루의 가치는 이미 빵 가격 안에 들어 있으므로 모든 판매액 430달러를 합하면 중복계산이다.","statement":"같은 해에 국내 농가가 밀을 100달러에 방앗간에 팔았다. 방앗간은 만든 밀가루를 150달러에 제과점으로 넘겼고, 제과점은 빵을 만들어 가계에 180달러에 판매했다. 제시된 재료 외에는 중간 투입물이 없다. (1) 최종재 방식 GDP, (2) 생산 단계별 부가가치, (3) 부가가치 합계가 GDP와 같은 이유를 설명하시오.","images":[],"restored":false,"source":"교재 사진에서 확인한 유형 · 지문 재구성","explanationSource":"학습용 자체 작성 해설"},"29-16":{"id":"29-16","chapter":29,"kind":"quiz","answer":"b","prompt":"다른 조건이 같을 때, 중앙은행의 다음 조치 중 통화량을 줄이는 방향으로 작용하는 것은?","options":["공개시장에서 국채 매입","은행 지급준비금에 지급하는 이자율 인상","지급준비율 인하","중앙은행 대출금리 인하"],"explanation":"지급준비금 이자율이 높아지면 은행은 준비금을 더 보유할 유인이 커집니다. 대출과 예금 창출이 감소하는 방향으로 작용합니다.","statement":"다른 조건이 같을 때, 중앙은행의 다음 조치 중 통화량을 줄이는 방향으로 작용하는 것은?","images":[],"restored":true,"source":"수강생 후기 기반 복원 · 공식 원문 아님","explanationSource":"학습용 자체 작성 해설"},"30-07":{"id":"30-07","chapter":30,"kind":"quiz","answer":"d","prompt":"명목 GDP가 400, 실질 GDP가 200, 통화량이 100이다. 물가수준(P)을 비율로 표시할 때 P와 화폐유통속도(V)는 각각 얼마인가?","options":["P=0.5, V=2","P=2, V=2","P=4, V=2","P=2, V=4"],"explanation":"P = 명목 GDP ÷ 실질 GDP = 400 ÷ 200 = 2. MV = PY에서 V = 명목 GDP ÷ 통화량 = 400 ÷ 100 = 4입니다.","statement":"명목 GDP가 400, 실질 GDP가 200, 통화량이 100이다. 물가수준(P)을 비율로 표시할 때 P와 화폐유통속도(V)는 각각 얼마인가?","images":[],"restored":true,"source":"수강생 후기 기반 복원 · 공식 원문 아님","explanationSource":"학습용 자체 작성 해설"}};
+
 const priorExamIds = new Set(["10-quiz-2","10-quiz-5","10-application-9","11-quiz-2","11-quiz-4","11-application-7","21-quiz-5","21-quiz-10","23-quiz-7","23-application-9","24-quiz-4","24-quiz-7","26-quiz-4","26-quiz-7","26-application-5","27-quiz-1","27-quiz-5","27-application-9"]);
-const priorExamBadge = q => activeRange === 'final' && q.restored
+const priorExamBadge = q => activeRange !== 'midterm' && q.restored
   ? ' <span class="topic-pill" title="수강생 후기 기반 복원 · 공식 원문 아님">기출·복원</span>'
-  : activeRange === 'final' && priorExamIds.has(q.id)
+  : activeRange !== 'midterm' && priorExamIds.has(q.id)
   ? ' <span class="topic-pill" title="수강생 시험 후기 기준" aria-label="기출 (수강생 시험 후기 기준)">기출</span>' : '';
 let activeRange, rangeRequest = 0;
+let fullRecords = {}, focusRecords = {};
+const readRecords = name => { try { const x = JSON.parse(localStorage.getItem(name) || '{}'); return x && typeof x === 'object' && !Array.isArray(x) ? x : {}; } catch { return {}; } };
+fullRecords = readRecords(key);
+focusRecords = readRecords(focusKey);
+for (const value of Object.values(focusRecords)) if (value && value.checked && value.done === undefined) value.done = true;
 let data, chapter = 'all', kind = 'all', filter = 'all', selected = null, order = null, records = {}, reviewId = null;
-try {
-  const stored = JSON.parse(localStorage.getItem(key) || '{}');
-  if (stored && typeof stored === 'object' && !Array.isArray(stored)) records = stored;
-} catch {}
+records = fullRecords;
 const safe = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;'}[c]));
 const paragraphs = s => String(s || '').split('\n').map(p => `<p>${safe(p)}</p>`).join('');
 const record = q => records[q.id] || {};
@@ -22,7 +28,7 @@ const sourceLinks = q => q.references?.map(({title, url}) => `<p><a href="${safe
 const autoGraded = q => q.kind === 'quiz' || q.kind === 'ox';
 const choices = q => q.kind === 'ox' ? ['o', 'x'] : q.answerChoices || ['a', 'b', 'c', 'd'];
 function save() {
-  try { localStorage.setItem(key, JSON.stringify(records)); }
+  try { localStorage.setItem(activeRange === 'focus' ? focusKey : key, JSON.stringify(records)); }
   catch { toast('저장 공간이 부족합니다. 학습 기록을 내보내 주세요.'); }
 }
 function update(id, patch) {
@@ -175,12 +181,21 @@ $('#import').onchange = async e => {
           done: autoGraded(q) ? checked : r.done === true, checked, choice};
       }
     }
-    records = {...records, ...valid}; save(); render(); toast('학습 기록을 가져왔습니다.');
+    records = {...records, ...valid}; if (activeRange === 'focus') focusRecords = records; else fullRecords = records; save(); render(); toast('학습 기록을 가져왔습니다.');
   } catch { toast('올바른 학습 기록 JSON 파일을 선택해 주세요.'); }
   e.target.value = '';
 };
 
 function loadRange(range) {
+  if (range === 'focus') {
+    return loadRange('final').then(base => {
+      const byId = new Map(base.questions.map(q => [q.id,q]));
+      const ids = [...focusIds, '29-16', '30-07'];
+      if (ids.length !== 20 || ids.some(id => !byId.has(id))) throw Error('기출 문제 누락');
+      const questions = ids.map(id => ({...byId.get(id), ...focusOverrides[id]}));
+      return {...base, scope: '기말 기출·복원 20문항', questions};
+    });
+  }
   const file = range === 'final' ? 'final-data.json?v=20261201' : 'data.json?v=20261113';
   const read = path => fetch(path).then(response => {
     if (!response.ok) throw Error('문제 데이터를 불러오지 못했습니다.');
@@ -204,7 +219,10 @@ async function selectRange(range) {
     if (request !== rangeRequest) return;
     data = next;
     activeRange = range;
-    const final = range === 'final';
+    const final = range !== 'midterm';
+    const focus = range === 'focus';
+    records = focus ? focusRecords : fullRecords;
+    $('#focus-note').hidden = !focus;
     chapter = 'all'; kind = 'all'; filter = 'all';
     selected = null; order = null; reviewId = null;
     $('#filter').value = 'all';
@@ -217,12 +235,12 @@ async function selectRange(range) {
     });
     $$('[data-range]').forEach(button => button.setAttribute('aria-pressed', String(button.dataset.range === range)));
     $('#scope').textContent = data.scope;
-    $('#final-notes').hidden = !final;
+    $('#final-notes').hidden = !final || focus;
     $('#final-sources').hidden = !final;
     $('#midterm-sources').hidden = final;
     const count = kind => data.questions.filter(q => q.kind === kind).length;
     $('#inventory').textContent = final
-      ? `전체 ${data.questions.length}문항 · 퀴즈 ${count('quiz')} · OX ${count('ox')} · 응용 ${count('application')}`
+      ? (focus ? `기출·복원 20문항 · 객관식 15 · 응용 5` : `전체 ${data.questions.length}문항 · 퀴즈 ${count('quiz')} · OX ${count('ox')} · 응용 ${count('application')}`)
       : `교재 ${count('quiz') + count('application')}문항 해설 · 개념 OX ${count('ox')}문항`;
     render();
     window.Exam.setScope(data, range);
@@ -233,11 +251,11 @@ async function selectRange(range) {
   }
 }
 
-const rangeFromUrl = () => location.hash === '#final' ? 'final' : 'midterm';
+const rangeFromUrl = () => location.hash === '#final-focus' ? 'focus' : location.hash === '#final' ? 'final' : 'midterm';
 $$('[data-range]').forEach(button => {
   button.onclick = () => {
     const range = button.dataset.range;
-    history.replaceState(null, '', range === 'final' ? '#final' : location.pathname + location.search);
+    history.replaceState(null, '', range === 'focus' ? '#final-focus' : range === 'final' ? '#final' : location.pathname + location.search);
     selectRange(range);
   };
 });

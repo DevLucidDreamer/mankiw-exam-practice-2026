@@ -247,7 +247,7 @@ window.Exam = (() => {
   }
   function setScope(d, range) {
     source = d; byId = new Map(d.questions.map(q => [q.id, q]));
-    key = range === 'final' ? `${storageKey}-final` : storageKey;
+    key = range === 'focus' ? `${storageKey}-focus` : range === 'final' ? `${storageKey}-final` : storageKey;
     hasOx = d.questions.some(q => q.kind === 'ox');
     attempt = null; view = 'setup'; reviewFilter = 'all'; storageWarning = false;
     restore();
