@@ -4,6 +4,9 @@ const $$ = s => document.querySelectorAll(s);
 const key = 'mankiw-study-v1';
 const labels = {quiz: '간단한 퀴즈', application: '응용 문제', ox: '개념 OX'};
 const ranges = {};
+const priorExamIds = new Set(["10-quiz-2","10-quiz-5","11-quiz-2","11-quiz-4","21-quiz-5","21-quiz-10","23-quiz-7","24-quiz-4","24-quiz-7","26-quiz-4","26-quiz-7","26-application-5","27-quiz-1","27-quiz-5","27-application-9"]);
+const priorExamBadge = q => activeRange === 'final' && priorExamIds.has(q.id)
+  ? ' <span class="topic-pill" title="수강생 시험 후기 기준" aria-label="기출 (수강생 시험 후기 기준)">기출</span>' : '';
 let activeRange, rangeRequest = 0;
 let data, chapter = 'all', kind = 'all', filter = 'all', selected = null, order = null, records = {}, reviewId = null;
 try {
@@ -81,7 +84,7 @@ function render() {
   $('#question-list').innerHTML = qs.map(q => {
     const r = record(q);
     const icon = r.bookmark ? '★' : r.done ? autoGraded(q) && r.choice !== q.answer ? '↻' : '✓' : '○';
-    return `<button data-id="${q.id}" class="${selected === q.id ? 'selected' : ''}" aria-pressed="${selected === q.id}"><span><small>${q.chapter}장 · ${labels[q.kind]}</small>문제 ${q.number}${q.topic ? `<small class="topic">${safe(q.topic)}</small>` : ''}</span><span class="status">${icon}</span></button>`;
+    return `<button data-id="${q.id}" class="${selected === q.id ? 'selected' : ''}" aria-pressed="${selected === q.id}"><span><small>${q.chapter}장 · ${labels[q.kind]}</small>문제 ${q.number}${priorExamBadge(q)}${q.topic ? `<small class="topic">${safe(q.topic)}</small>` : ''}</span><span class="status">${icon}</span></button>`;
   }).join('');
   $$('#question-list button').forEach(b => { b.onclick = () => { selected = b.dataset.id; reviewId = null; render(); }; });
   card(qs);
@@ -103,7 +106,7 @@ function card(qs) {
     : `<div class="source-images">${q.images.map((src, i) => `<img src="${safe(src)}" alt="${q.chapter}장 ${labels[q.kind]} ${q.number} 원문 ${i + 1}" loading="eager">`).join('')}</div>`;
   $('#card').innerHTML = `
     <div class="card-top"><span class="badge">CHAPTER ${String(q.chapter).padStart(2, '0')} · ${q.kind === 'ox' ? 'CONCEPT OX' : q.kind === 'quiz' ? 'QUICK QUIZ' : 'APPLICATION'}</span><button class="bookmark" id="bookmark" aria-label="북마크 ${r.bookmark ? '해제' : '추가'}" aria-pressed="${!!r.bookmark}">${r.bookmark ? '★' : '☆'}</button></div>
-    <h2>${labels[q.kind]} ${q.number}</h2><div class="meta">${safe(meta)}</div>${prompt}
+    <h2>${labels[q.kind]} ${q.number}${priorExamBadge(q)}</h2><div class="meta">${safe(meta)}</div>${prompt}
     ${graded ? `<div class="choices ${q.kind === 'ox' ? 'ox-choices' : ''}" role="group" aria-label="답 선택">${choices(q).map(c => `<button data-choice="${c}" aria-pressed="${r.choice === c}" class="${r.choice === c ? 'chosen' : ''} ${r.checked && c === q.answer ? 'correct' : ''} ${r.checked && c === r.choice && c !== q.answer ? 'incorrect' : ''}">${c.toUpperCase()}${q.kind === 'ox' ? `<small>${c === 'o' ? '옳다' : '틀리다'}</small>` : ''}</button>`).join('')}</div>
     <div class="actions"><button id="check" class="primary">${r.checked ? '다시 채점' : '정답·해설 확인'}</button><button id="retry">이 문제 다시 풀기</button></div>
     ${r.checked ? `<div class="result ${r.choice === q.answer ? '' : 'wrong'}"><b>${r.choice === q.answer ? '정답입니다.' : '오답입니다. 해설을 확인하세요.'}</b><br>${q.kind === 'quiz' ? '교재 정답' : '정답'}: ${q.answer.toUpperCase()} · 선택한 답: ${safe((r.choice || '').toUpperCase())}</div>${q.reviewNote ? `<div class="review-note">${safe(q.reviewNote)}</div>` : ''}` : ''}`
