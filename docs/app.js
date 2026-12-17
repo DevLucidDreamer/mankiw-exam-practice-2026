@@ -4,7 +4,7 @@ const $$ = s => document.querySelectorAll(s);
 const key = 'mankiw-study-v1';
 const labels = {quiz: '간단한 퀴즈', application: '응용 문제', ox: '개념 OX'};
 const ranges = {};
-const priorExamIds = new Set(["10-quiz-2","10-quiz-5","11-quiz-2","11-quiz-4","21-quiz-5","21-quiz-10","23-quiz-7","24-quiz-4","24-quiz-7","26-quiz-4","26-quiz-7","26-application-5","27-quiz-1","27-quiz-5","27-application-9"]);
+const priorExamIds = new Set(["10-quiz-2","10-quiz-5","10-application-9","11-quiz-2","11-quiz-4","11-application-7","21-quiz-5","21-quiz-10","23-quiz-7","23-application-9","24-quiz-4","24-quiz-7","26-quiz-4","26-quiz-7","26-application-5","27-quiz-1","27-quiz-5","27-application-9"]);
 const priorExamBadge = q => activeRange === 'final' && priorExamIds.has(q.id)
   ? ' <span class="topic-pill" title="수강생 시험 후기 기준" aria-label="기출 (수강생 시험 후기 기준)">기출</span>' : '';
 let activeRange, rangeRequest = 0;
